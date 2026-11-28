@@ -1,0 +1,60 @@
+{
+  "_read_me": "Edit this file to match your project. Class names must match labels.txt from Teachable Machine exactly. Sizes are metres, masses kg, torques N*m (1 kg*cm = 0.098 N*m). All item sizes and masses are rough starting guesses - weigh your real items and update them.",
+
+  "model": "model/model_unquant.tflite",
+  "labels": "model/labels.txt",
+  "confidence_threshold": 0.70,
+
+  "classes": {
+    "Paper":         {"section": "A", "item": "paper"},
+    "Plastic":       {"section": "B", "item": "bottle"},
+    "Metal":         {"section": "C", "item": "can"},
+    "General waste": {"section": "D", "item": "wrapper"},
+    "Nothing":       {"section": null, "item": null}
+  },
+
+  "servo": {
+    "pan_positions_deg": {"1": 45, "2": 135},
+    "home_position": "1",
+    "section_moves": {"A": ["1", -1], "C": ["1", 1], "B": ["2", -1], "D": ["2", 1]},
+    "tilt_angle_deg": 40,
+    "speed_deg_per_s": 150,
+    "pan_torque_nm": 0.9,
+    "tilt_torque_nm": 0.9,
+    "pan_stiffness": 8.0,
+    "tilt_stiffness": 8.0,
+    "damping": 0.25
+  },
+
+  "timing": {
+    "settle_speed_m_s": 0.03,
+    "settle_time_s": 0.3,
+    "max_land_wait_s": 3.0,
+    "photo_pause_s": 0.4,
+    "tip_hold_s": 1.2,
+    "not_sure_hold_s": 2.0,
+    "max_check_wait_s": 2.5
+  },
+
+  "physics": {
+    "timestep": 0.001,
+    "tray_friction": 0.35,
+    "bin_friction": 0.6
+  },
+
+  "view": {
+    "wall_opacity": 0.18,
+    "width": 860,
+    "height": 720
+  },
+
+  "items": {
+    "can":     {"type": "cylinder", "size": [0.033, 0.0575],       "mass": 0.015, "friction": 0.40, "rgba": [0.75, 0.76, 0.80, 1]},
+    "bottle":  {"type": "cylinder", "size": [0.033, 0.100],        "mass": 0.020, "friction": 0.40, "rgba": [0.55, 0.80, 0.95, 1]},
+    "carton":  {"type": "box",      "size": [0.035, 0.025, 0.060], "mass": 0.030, "friction": 0.50, "rgba": [0.95, 0.90, 0.75, 1]},
+    "paper":   {"type": "box",      "size": [0.050, 0.040, 0.010], "mass": 0.020, "friction": 0.55, "rgba": [0.97, 0.97, 0.95, 1]},
+    "wrapper": {"type": "sphere",   "size": [0.030],               "mass": 0.010, "friction": 0.60, "rgba": [0.90, 0.30, 0.30, 1]},
+    "jar":     {"type": "cylinder", "size": [0.035, 0.045],        "mass": 0.250, "friction": 0.40, "rgba": [0.60, 0.85, 0.65, 1]}
+  },
+  "copies_per_item": 4
+}
