@@ -1,0 +1,634 @@
+{
+ "parts": {
+  "Body/Floor": {
+   "file": "Body__Floor.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Body/Walls": {
+   "file": "Body__Walls.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Body/Dividers": {
+   "file": "Body__Dividers.stl",
+   "color": [
+    0.6200000002918433,
+    0.48000000468553666,
+    0.2999999961013092,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Body/Foot BL": {
+   "file": "Body__Foot_BL.stl",
+   "color": [
+    0.19999999868206275,
+    0.19999999868206275,
+    0.19999999868206275,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Body/Foot FL": {
+   "file": "Body__Foot_FL.stl",
+   "color": [
+    0.19999999868206275,
+    0.19999999868206275,
+    0.19999999868206275,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Body/Foot BR": {
+   "file": "Body__Foot_BR.stl",
+   "color": [
+    0.19999999868206275,
+    0.19999999868206275,
+    0.19999999868206275,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Body/Foot FR": {
+   "file": "Body__Foot_FR.stl",
+   "color": [
+    0.19999999868206275,
+    0.19999999868206275,
+    0.19999999868206275,
+    1.0
+   ],
+   "group": "Body",
+   "moving": null
+  },
+  "Roof/Hopper": {
+   "file": "Roof__Hopper.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/Locating skirt": {
+   "file": "Roof__Locating_skirt.stl",
+   "color": [
+    0.6200000002918433,
+    0.48000000468553666,
+    0.2999999961013092,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/Drop collar": {
+   "file": "Roof__Drop_collar.stl",
+   "color": [
+    0.6200000002918433,
+    0.48000000468553666,
+    0.2999999961013092,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/IR emitter": {
+   "file": "Roof__IR_emitter.stl",
+   "color": [
+    0.12000000139546163,
+    0.12000000139546163,
+    0.13000000109304727,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/IR receiver": {
+   "file": "Roof__IR_receiver.stl",
+   "color": [
+    0.12000000139546163,
+    0.12000000139546163,
+    0.13000000109304727,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/LED light ring": {
+   "file": "Roof__LED_light_ring.stl",
+   "color": [
+    0.9200000123974647,
+    0.9200000123974647,
+    0.8999999981853642,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/Camera": {
+   "file": "Roof__Camera.stl",
+   "color": [
+    0.12000000139546163,
+    0.12000000139546163,
+    0.13000000109304727,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Roof/Camera bracket": {
+   "file": "Roof__Camera_bracket.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Roof",
+   "moving": null
+  },
+  "Mechanism/Centre post": {
+   "file": "Mechanism__Centre_post.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": null
+  },
+  "Mechanism/Pan servo": {
+   "file": "Mechanism__Pan_servo.stl",
+   "color": [
+    0.12000000139546163,
+    0.12000000139546163,
+    0.13000000109304727,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": null
+  },
+  "Mechanism/Position plate (marks 1 + 2)": {
+   "file": "Mechanism__Position_plate_marks_1_and_2.stl",
+   "color": [
+    0.9200000123974647,
+    0.9200000123974647,
+    0.8999999981853642,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": null
+  },
+  "Drawer A/Bin box": {
+   "file": "Drawer_A__Bin_box.stl",
+   "color": [
+    0.18000000230218868,
+    0.4300000078368356,
+    0.8700000096288311,
+    1.0
+   ],
+   "group": "Drawer A",
+   "moving": null
+  },
+  "Drawer A/Front face": {
+   "file": "Drawer_A__Front_face.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Drawer A",
+   "moving": null
+  },
+  "Drawer A/Handle": {
+   "file": "Drawer_A__Handle.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Drawer A",
+   "moving": null
+  },
+  "Drawer A/Label plate": {
+   "file": "Drawer_A__Label_plate.stl",
+   "color": [
+    0.18000000230218868,
+    0.4300000078368356,
+    0.8700000096288311,
+    1.0
+   ],
+   "group": "Drawer A",
+   "moving": null
+  },
+  "Drawer A/Status LED": {
+   "file": "Drawer_A__Status_LED.stl",
+   "color": [
+    0.18000000230218868,
+    0.4300000078368356,
+    0.8700000096288311,
+    1.0
+   ],
+   "group": "Drawer A",
+   "moving": null
+  },
+  "Drawer B/Bin box": {
+   "file": "Drawer_B__Bin_box.stl",
+   "color": [
+    0.9100000088894052,
+    0.5099999951771147,
+    0.23000000233836893,
+    1.0
+   ],
+   "group": "Drawer B",
+   "moving": null
+  },
+  "Drawer B/Front face": {
+   "file": "Drawer_B__Front_face.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Drawer B",
+   "moving": null
+  },
+  "Drawer B/Handle": {
+   "file": "Drawer_B__Handle.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Drawer B",
+   "moving": null
+  },
+  "Drawer B/Label plate": {
+   "file": "Drawer_B__Label_plate.stl",
+   "color": [
+    0.9100000088894052,
+    0.5099999951771147,
+    0.23000000233836893,
+    1.0
+   ],
+   "group": "Drawer B",
+   "moving": null
+  },
+  "Drawer B/Status LED": {
+   "file": "Drawer_B__Status_LED.stl",
+   "color": [
+    0.9100000088894052,
+    0.5099999951771147,
+    0.23000000233836893,
+    1.0
+   ],
+   "group": "Drawer B",
+   "moving": null
+  },
+  "Drawer C/Bin box": {
+   "file": "Drawer_C__Bin_box.stl",
+   "color": [
+    0.1599999991998655,
+    0.6200000002918433,
+    0.5600000132598122,
+    1.0
+   ],
+   "group": "Drawer C",
+   "moving": null
+  },
+  "Drawer C/Front face": {
+   "file": "Drawer_C__Front_face.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Drawer C",
+   "moving": null
+  },
+  "Drawer C/Handle": {
+   "file": "Drawer_C__Handle.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Drawer C",
+   "moving": null
+  },
+  "Drawer C/Label plate": {
+   "file": "Drawer_C__Label_plate.stl",
+   "color": [
+    0.1599999991998655,
+    0.6200000002918433,
+    0.5600000132598122,
+    1.0
+   ],
+   "group": "Drawer C",
+   "moving": null
+  },
+  "Drawer C/Status LED": {
+   "file": "Drawer_C__Status_LED.stl",
+   "color": [
+    0.1599999991998655,
+    0.6200000002918433,
+    0.5600000132598122,
+    1.0
+   ],
+   "group": "Drawer C",
+   "moving": null
+  },
+  "Drawer D/Bin box": {
+   "file": "Drawer_D__Bin_box.stl",
+   "color": [
+    0.5600000132598122,
+    0.3600000050599685,
+    0.7099999974147344,
+    1.0
+   ],
+   "group": "Drawer D",
+   "moving": null
+  },
+  "Drawer D/Front face": {
+   "file": "Drawer_D__Front_face.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Drawer D",
+   "moving": null
+  },
+  "Drawer D/Handle": {
+   "file": "Drawer_D__Handle.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Drawer D",
+   "moving": null
+  },
+  "Drawer D/Label plate": {
+   "file": "Drawer_D__Label_plate.stl",
+   "color": [
+    0.5600000132598122,
+    0.3600000050599685,
+    0.7099999974147344,
+    1.0
+   ],
+   "group": "Drawer D",
+   "moving": null
+  },
+  "Drawer D/Status LED": {
+   "file": "Drawer_D__Status_LED.stl",
+   "color": [
+    0.5600000132598122,
+    0.3600000050599685,
+    0.7099999974147344,
+    1.0
+   ],
+   "group": "Drawer D",
+   "moving": null
+  },
+  "Display/Bezel": {
+   "file": "Display__Bezel.stl",
+   "color": [
+    0.12000000139546163,
+    0.12000000139546163,
+    0.13000000109304727,
+    1.0
+   ],
+   "group": "Display",
+   "moving": null
+  },
+  "Display/Screen": {
+   "file": "Display__Screen.stl",
+   "color": [
+    0.19999999868206275,
+    0.25000000067158873,
+    0.31999999984277305,
+    1.0
+   ],
+   "group": "Display",
+   "moving": null
+  },
+  "Electronics/Pod case": {
+   "file": "Electronics__Pod_case.stl",
+   "color": [
+    0.6200000002918433,
+    0.48000000468553666,
+    0.2999999961013092,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Vented lid": {
+   "file": "Electronics__Vented_lid.stl",
+   "color": [
+    0.7800000017700219,
+    0.6300000081935074,
+    0.4200000063077036,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Power bank": {
+   "file": "Electronics__Power_bank.stl",
+   "color": [
+    0.9200000123974647,
+    0.9200000123974647,
+    0.8999999981853642,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Controller board": {
+   "file": "Electronics__Controller_board.stl",
+   "color": [
+    0.09999999991362188,
+    0.4500000038597685,
+    0.25000000067158873,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Standoff -38 75": {
+   "file": "Electronics__Standoff_-38_75.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Standoff -38 121": {
+   "file": "Electronics__Standoff_-38_121.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Standoff 38 75": {
+   "file": "Electronics__Standoff_38_75.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Electronics/Standoff 38 121": {
+   "file": "Electronics__Standoff_38_121.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Electronics",
+   "moving": null
+  },
+  "Mechanism/Turntable + pointer": {
+   "file": "Mechanism__Turntable_and_pointer.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": "pan"
+  },
+  "Mechanism/Tilt servo": {
+   "file": "Mechanism__Tilt_servo.stl",
+   "color": [
+    0.12000000139546163,
+    0.12000000139546163,
+    0.13000000109304727,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": "pan"
+  },
+  "Mechanism/Servo horn": {
+   "file": "Mechanism__Servo_horn.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": "pan"
+  },
+  "Mechanism/Tilt axle": {
+   "file": "Mechanism__Tilt_axle.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": "pan"
+  },
+  "Mechanism/Tray mount": {
+   "file": "Mechanism__Tray_mount.stl",
+   "color": [
+    0.4500000038597685,
+    0.4500000038597685,
+    0.47000000295008587,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": "tilt"
+  },
+  "Mechanism/Tray (open ends)": {
+   "file": "Mechanism__Tray_open_ends.stl",
+   "color": [
+    0.9200000123974647,
+    0.9200000123974647,
+    0.8999999981853642,
+    1.0
+   ],
+   "group": "Mechanism",
+   "moving": "tilt"
+  }
+ },
+ "dims": {
+  "W": 360.0,
+  "H": 240.0,
+  "t": 5.0,
+  "R": 144.0,
+  "O": 115.0,
+  "HD": 140.0,
+  "TRAY_Z": 206.0,
+  "POST": 20.0,
+  "CX": 88.75,
+  "PIVOT_Z": 200.0,
+  "TL": 160.0,
+  "TD": 130.0,
+  "POS": {
+   "1": 45.0,
+   "2": 135.0
+  },
+  "SECTION": {
+   "C": [
+    1,
+    1
+   ],
+   "A": [
+    1,
+    -1
+   ],
+   "D": [
+    2,
+    1
+   ],
+   "B": [
+    2,
+    -1
+   ]
+  }
+ }
+}
