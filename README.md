@@ -9,6 +9,8 @@ simulation of your v2 bin turns the tray, tips it, and checks which drawer the i
 
 The YAI quest page says simulations are judged the same as hardware builds.
 
+Team plan: [two-week plan with a Gantt chart](docs/two-week-plan.md) (30 Nov to 13 Dec 2026).
+
 ---
 
 ## 1. Set up (once, on your MacBook)
