@@ -1,5 +1,7 @@
 # Bin sorter simulation (sense → decide → act)
 
+![v3 design: same outside, deck + doors inside, only the target door opens](docs/v3-preview.png)
+
 A real AI model looks at a photo, decides which drawer the item belongs in, and a physics
 simulation of your v2 bin turns the tray, tips it, and checks which drawer the item really lands in.
 
@@ -8,6 +10,23 @@ simulation of your v2 bin turns the tray, tips it, and checks which drawer the i
 - **Act:** MuJoCo physics of the v2 bin (turn to position 1 or 2, tip ±40°)
 
 The YAI quest page says simulations are judged the same as hardware builds.
+
+Team plan: [two-week plan with a Gantt chart](docs/two-week-plan.md) (30 Nov to 13 Dec 2026).
+
+**Size:** the simulated bin is canteen size (`bin_scale` 2.5 in `config.json`: 900 mm wide, drop opening about 1 m high,
+four drawers of about 42 L). Items are always real size. Set `bin_scale` to 1.0 to simulate the small 3D-print model.
+
+**Design (v3):** a **deck** layer sits on the divider tops and covers all four drawers, with a **door** over each one.
+The AI decides, only the right door opens, then the tray turns and tips. An item that falls early lands on the closed
+deck, never in the wrong drawer, and the closed drawers keep food-waste smells in. Switch designs to compare:
+
+```bash
+python sorter_sim.py --stress 5 --design deck   # v3: deck + doors (default)
+python sorter_sim.py --stress 5 --design old    # v2: tray only
+```
+
+**Classes:** Paper (A), Plastic and metal (B), Food waste (C), General waste (D), plus Nothing.
+Separating food waste comes from the team's research into Singapore's waste categories.
 
 ---
 
@@ -35,7 +54,8 @@ Press **1–4** to drop an item into drawer A–D. This checks the physics works
 ## 3. Train your AI in Teachable Machine
 
 1. teachablemachine.withgoogle.com → **Image Project → Standard image model**
-2. Make one class per bin, plus a class called **Nothing** (photos of the empty tray).
+2. Make one class per bin: **Paper**, **Plastic and metal**, **Food waste**, **General waste**, plus **Nothing**
+   (photos of the empty background).
    The class names must match the names in `config.json` → `classes` **exactly**
    (or change `config.json` to match yours).
 3. Train, then **Export Model → Tensorflow Lite → Floating point → Download my model**.
@@ -54,8 +74,9 @@ in new TensorFlow versions (the "DepthwiseConv2D groups" error). The TFLite file
 | **Test table** (no window) | `python sorter_sim.py --test test_photos` |
 | Physics stress test | `python sorter_sim.py --stress 10` |
 | Heavier items (×3 mass) | `python sorter_sim.py --stress 10 --mass-scale 3` |
-| Stickier items/tray | `python sorter_sim.py --stress 10 --friction 0.9` |
+| Sticky items (like wet food) | `python sorter_sim.py --stress 10 --friction 1.2` |
 | Make a demo video (no window) | `python sorter_sim.py --record-demo demo.mp4` |
+| Compare old vs new design | `python sorter_sim.py --stress 5 --design old` (or `deck`) |
 
 The first webcam run asks for camera permission. If it doesn't work:
 **System Settings → Privacy & Security → Camera** → allow Terminal (or VS Code), then run again.
@@ -94,10 +115,13 @@ Every run saves a CSV in `runs/`:
 - `classes`: which class goes to which drawer, and which shape is dropped in the simulation
 - `confidence_threshold`: below this, the bin holds the item back ("ask a person")
 - `servo`: tilt angle, speed, torque (from your servo's datasheet: kg·cm × 0.098 = N·m)
-- `physics`: tray friction (smooth acrylic is lower than cardboard)
+- `bin_scale`: 2.5 = canteen size, 1.0 = the 3D-print model
+- `mechanism`: `deck_doors` (true = v3 deck + doors), door opening angle, speed and motor strength
+- `physics`: tray friction (smooth acrylic is lower than cardboard), contact stiffness (leave it)
 - `items`: sizes (metres) and masses (kg). **These are rough guesses: weigh your real items and update them.**
 
-The bin's shape comes from the `meshes` folder (exported from the Fusion/STEP model).
+The bin's shape comes from the `meshes` folder, exported from `cad/bin_cad.py` (see `cad/README.md`).
+The STEP and STL files for Fusion 360 / 3D printing are in `cad/`.
 
 ## 7. Be honest about what this is
 

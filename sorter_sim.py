@@ -142,7 +142,8 @@ class BinSim:
         self.d.qpos[self.jp] = self.home
         self.pan_cmd = self.pan_target = self.home
         self.tilt_cmd = self.tilt_target = 0.0
-        self.d.ctrl[:] = [self.home, 0.0]
+        self.d.ctrl[:] = 0.0
+        self.d.ctrl[0] = self.home
         self.items = {}   # preset -> list of body ids
         for b in range(self.m.nbody):
             n = self.m.body(b).name
@@ -150,8 +151,25 @@ class BinSim:
                 preset = n[5:].rsplit("_", 1)[0]
                 self.items.setdefault(preset, []).append(b)
         self.next_copy = {k: 0 for k in self.items}
-        self.bounds = bin_model.drawer_bounds()
+        self.S = cfg.get("bin_scale", 1.0)
+        self.bounds = bin_model.drawer_bounds(self.S)
         self.limits = (sv["pan_torque_nm"], sv["tilt_torque_nm"])
+        # deck + doors design: one motor per door (actuators after pan and tilt)
+        mech = cfg.get("mechanism", {})
+        self.deck = bool(mech.get("deck_doors", False))
+        self.door_act, self.door_q, self.door_open = {}, {}, {}
+        if self.deck:
+            for key, sy in (("A", -1), ("B", -1), ("C", 1), ("D", 1)):
+                self.door_act[key] = self.m.actuator(f"door_{key}_servo").id
+                self.door_q[key] = self.m.joint(f"door_{key}").qposadr[0]
+                self.door_open[key] = sy * math.radians(mech["door_open_deg"])
+            self.door_speed = math.radians(mech["door_speed_deg_per_s"])
+        self.door_cmd = {k: 0.0 for k in self.door_act}
+        tilt_body = self.m.body("tilt").id
+        self.tray_geoms = {g for g in range(self.m.ngeom)
+                           if self.m.geom_bodyid[g] == tilt_body and self.m.geom_contype[g] != 0}
+        self.deck_z0 = bin_model.load_parts()["dims"].get("DECK_Z0", 140.0) * 0.001 * self.S
+        self.door_target = {k: 0.0 for k in self.door_act}
         mujoco.mj_forward(self.m, self.d)
         self.reset_peaks()
 
@@ -164,6 +182,10 @@ class BinSim:
             self.pan_cmd += float(np.clip(self.pan_target - self.pan_cmd, -lim, lim))
             self.tilt_cmd += float(np.clip(self.tilt_target - self.tilt_cmd, -lim, lim))
             self.d.ctrl[0], self.d.ctrl[1] = self.pan_cmd, self.tilt_cmd
+            for k, a in self.door_act.items():
+                dl = self.door_speed * self.dt
+                self.door_cmd[k] += float(np.clip(self.door_target[k] - self.door_cmd[k], -dl, dl))
+                self.d.ctrl[a] = self.door_cmd[k]
             mujoco.mj_step(self.m, self.d)
             f = self.d.actuator_force
             self.peak[0] = max(self.peak[0], abs(f[0]))
@@ -202,17 +224,18 @@ class BinSim:
         tmp, quat = np.zeros(4), np.zeros(4)
         mujoco.mju_mulQuat(tmp, q_tilt, q_lie)
         mujoco.mju_mulQuat(quat, q_yaw, tmp)
-        jit = 0.012
+        S = self.S
+        jit = 0.012 * S
         dims = bin_model.load_parts()["dims"]
-        W, H, R, O, t = (dims[k_] * 0.001 for k_ in ("W", "H", "R", "O", "t"))
+        W, H, R, O, t = (dims[k_] * 0.001 * S for k_ in ("W", "H", "R", "O", "t"))
 
         def inner_half(z):  # half-width inside the roof at height z (horizontal wall thickness included)
             if z <= H:
                 return W / 2 - t
             return W / 2 - (W - O) / 2 * (z - H) / R - t / math.cos(math.atan2((W - O) / 2, R))
 
-        z = 0.375 - vert
-        while z - vert > 0.235 and inner_half(z + vert) < horiz + vert * 0.15 + jit + 0.006:
+        z = 0.375 * S - vert
+        while z - vert > 0.235 * S and inner_half(z + vert) < horiz + vert * 0.15 + jit + 0.006:
             z -= 0.002
         self.d.qpos[q:q + 3] = [rng.uniform(-jit, jit), rng.uniform(-jit, jit), z]
         self.d.qpos[q + 3:q + 7] = quat
@@ -232,14 +255,37 @@ class BinSim:
         v = self._vadr(body)
         return float(np.linalg.norm(self.d.qvel[v:v + 3]))
 
+    def touching_tray(self, body):
+        """True if the item is actually touching the tray (better than guessing from its height)."""
+        g0 = self.m.body_geomadr[body]
+        for i in range(self.d.ncon):
+            c = self.d.contact[i]
+            if (c.geom1 == g0 and c.geom2 in self.tray_geoms) or (c.geom2 == g0 and c.geom1 in self.tray_geoms):
+                return True
+        return False
+
     def where(self, body):
+        if self.touching_tray(body):
+            return "tray"
         x, y, z = self.item_pos(body)
         for key, (x0, x1, y0, y1, zt) in self.bounds.items():
             if x0 <= x <= x1 and y0 <= y <= y1 and z <= zt:
                 return key
-        if math.hypot(x, y) < 0.11 and 0.17 < z < 0.30:
+        S = self.S
+        if self.deck and 0.135 * S < z < 0.20 * S and abs(x) < 0.175 * S and abs(y) < 0.175 * S:
+            return "deck"
+        if math.hypot(x, y) < 0.11 * S and 0.17 * S < z < 0.30 * S:
             return "tray"
         return "elsewhere"
+
+    def set_door(self, key, open_):
+        if key in self.door_target:
+            self.door_target[key] = self.door_open[key] if open_ else 0.0
+
+    def door_done(self, key, tol_deg=4.0):
+        if key not in self.door_q:
+            return True
+        return abs(self.d.qpos[self.door_q[key]] - self.door_target[key]) < math.radians(tol_deg)
 
     def at_target(self, tol_deg=1.5):
         return (abs(self.d.qpos[self.jp] - self.pan_target) < math.radians(tol_deg)
@@ -267,6 +313,7 @@ class SortCycle:
 
     def status(self):
         names = dict(drop="Dropping in", photo="Landed: IR beam -> taking photo", not_sure="Not sure: waiting for a person",
+                     door=f"Opening door {self.dec.get('section')}", close="Closing the door",
                      turn="Turning", tip="Tipping", ret="Returning to home", check="Checking which drawer", done="Done")
         s = names.get(self.phase, self.phase)
         if self.phase == "turn":
@@ -297,7 +344,7 @@ class SortCycle:
                 if self._settled(h) or self.t_phase > tm["max_land_wait_s"]:
                     w = sim.where(self.body)
                     if w != "tray":
-                        self._finish(w, "missed the tray while dropping")
+                        self._finish(w, "missed the tray while dropping" + (" (landed on the closed deck)" if w == "deck" else ""))
                     else:
                         self._go("photo")
             elif self.phase == "photo":
@@ -306,8 +353,16 @@ class SortCycle:
                         self._go("not_sure")
                     else:
                         self.move = sv["section_moves"][self.dec["section"]]
-                        sim.pan_target = sim.pos_rad[self.move[0]]
-                        self._go("turn")
+                        if sim.deck:
+                            sim.set_door(self.dec["section"], True)
+                            self._go("door")
+                        else:
+                            sim.pan_target = sim.pos_rad[self.move[0]]
+                            self._go("turn")
+            elif self.phase == "door":
+                if sim.door_done(self.dec["section"]) or self.t_phase > 2:
+                    sim.pan_target = sim.pos_rad[self.move[0]]
+                    self._go("turn")
             elif self.phase == "not_sure":
                 if self.t_phase >= tm["not_sure_hold_s"]:
                     sim.park(self.body)
@@ -318,7 +373,8 @@ class SortCycle:
                     self._go("tip")
             elif self.phase == "tip":
                 reached = sim.at_target(3.0)
-                if (reached and (sim.where(self.body) != "tray" and self.t_phase > 0.3)) or \
+                self.off_tray_for = 0.0 if sim.touching_tray(self.body) else getattr(self, "off_tray_for", 0.0) + h
+                if (reached and self.off_tray_for >= 0.3) or \
                         (reached and self.t_phase > tm["tip_hold_s"] + 1.0) or self.t_phase > 5:
                     sim.tilt_target = 0.0
                     self._go("ret")
@@ -327,11 +383,23 @@ class SortCycle:
                     sim.pan_target = sim.home
                 if sim.at_target() or self.t_phase > 5:
                     self.settled_for = 0.0
+                    if sim.deck:
+                        self._go("close")
+                    else:
+                        self._go("check")
+            elif self.phase == "close":
+                # only shut the door once the item has dropped below the deck (or after 1.5 s)
+                below = sim.item_pos(self.body)[2] < sim.deck_z0 - 0.01 * sim.S
+                if (below or self.t_phase > 1.5) and sim.door_target[self.dec["section"]] != 0.0:
+                    sim.set_door(self.dec["section"], False)
+                if sim.door_target[self.dec["section"]] == 0.0 and (sim.door_done(self.dec["section"]) or self.t_phase > 3.5):
+                    self.settled_for = 0.0
                     self._go("check")
             elif self.phase == "check":
                 if self._settled(h) or self.t_phase > tm["max_check_wait_s"]:
                     w = sim.where(self.body)
-                    note = {"tray": "stuck on the tray (did not slide off)", "elsewhere": "fell outside the drawers"}.get(w, "")
+                    note = {"tray": "stuck on the tray (did not slide off)", "elsewhere": "fell outside the drawers",
+                            "deck": "fell onto the closed deck (safe: not in a wrong drawer)"}.get(w, "")
                     self._finish(w, note)
         return self.phase
 
@@ -411,8 +479,9 @@ class View:
         self.r = mujoco.Renderer(sim.m, self.H, self.W)
         self.cam = mujoco.MjvCamera()
         self.cam.type = mujoco.mjtCamera.mjCAMERA_FREE
-        self.cam.lookat[:] = [0, 0, 0.19]
-        self.cam.distance, self.cam.azimuth, self.cam.elevation = 0.95, 125, -26
+        S = cfg.get("bin_scale", 1.0)
+        self.cam.lookat[:] = [0, 0, 0.19 * S]
+        self.cam.distance, self.cam.azimuth, self.cam.elevation = 0.95 * S, 125, -26
         self.opt = mujoco.MjvOption()
         self.opt.geomgroup[3] = 0
         self.sim = sim
@@ -586,9 +655,9 @@ def interactive(args, cfg):
         elif key == ord("s"):
             view.cam.elevation = min(-2, view.cam.elevation + 4)
         elif key == ord("z"):
-            view.cam.distance = max(0.4, view.cam.distance * 0.92)
+            view.cam.distance = max(0.3, view.cam.distance * 0.92)
         elif key == ord("x"):
-            view.cam.distance = min(3.0, view.cam.distance / 0.92)
+            view.cam.distance = min(8.0, view.cam.distance / 0.92)
         elif key == ord("v"):
             for g in range(sim.m.ngeom):
                 if sim.m.geom_rgba[g][3] < 0.99 and sim.m.geom(g).name.startswith("vis_"):
@@ -717,6 +786,21 @@ def stress(args, cfg):
         print(f"  {name:9s} {it['mass'] * 1000:5.0f} g" + "".join(f"{c:>7s}" for c in cells) +
               f"   {peak:.2f} / {lim['tilt_torque_nm']:.2f} N*m{warn}")
     fails = [r for r in log.rows if r["mechanism_ok"] is False]
+    kinds_count = {"wrong drawer": 0, "on the closed deck": 0, "stuck on tray": 0, "elsewhere": 0}
+    for r in fails:
+        if r["landed"] in "ABCD":
+            kinds_count["wrong drawer"] += 1
+        elif r["landed"] == "deck":
+            kinds_count["on the closed deck"] += 1
+        elif r["landed"] == "tray":
+            kinds_count["stuck on tray"] += 1
+        else:
+            kinds_count["elsewhere"] += 1
+    total = len(log.rows)
+    ok_n = sum(r["mechanism_ok"] is True for r in log.rows)
+    design = "deck + doors (v3)" if sim.deck else "tray only (v2)"
+    print(f"\nDesign: {design}.  Correct drawer: {ok_n}/{total}.  " +
+          ",  ".join(f"{k}: {v}" for k, v in kinds_count.items()))
     if fails:
         print("\nFailures:")
         kinds = {}
@@ -773,9 +857,12 @@ def main():
     ap.add_argument("--friction", type=float, help="with --stress: override item and tray friction")
     ap.add_argument("--record-demo", metavar="VIDEO.mp4", help="no window: record a demo video, one item per drawer")
     ap.add_argument("--demo-order", default="ACBD")
+    ap.add_argument("--design", choices=["deck", "old"], help="deck = v3 (deck + doors), old = v2 (tray only); default from config.json")
     ap.add_argument("--seed", type=int, default=1)
     args = ap.parse_args()
     cfg = load_config(args.config)
+    if args.design:
+        cfg.setdefault("mechanism", {})["deck_doors"] = args.design == "deck"
     if args.test:
         test_folder(args, cfg)
     elif args.stress:
