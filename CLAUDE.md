@@ -9,8 +9,15 @@ A secondary-school team (3 students) entry for the **YAI Singapore youth AI hack
 - **Sense:** webcam photo (OpenCV), or photos from a folder
 - **Decide:** the team's own Teachable Machine image model (TensorFlow Lite export, run with LiteRT)
   plus a confidence threshold — below it, the bin holds the item back ("ask a person")
-- **Act:** a MuJoCo physics simulation of the team's 3D-designed bin: the tray turns to one of two
-  positions, tips ±40°, and the item slides into a drawer; the code then checks which drawer it landed in
+- **Act:** a MuJoCo physics simulation of the team's 3D-designed bin: the target drawer's door opens, the tray
+  turns to one of two positions, tips ±40°, the item slides through the door into the drawer, the door closes,
+  and the code checks which drawer it really landed in
+
+**Design v3 (28 Nov 2026, team idea):** one extra layer, same outer size. A **deck** plate rests on the divider
+tops (z 140–145 mm at scale 1) and covers all four drawers; each drawer has a **door** in the deck (hole 26–145 mm
+from the centre lines), hinged on its bottom outer edge, swinging **down** 85° into the drawer, driven by its own
+motor on the deck by the wall. Only the target door opens. `config.json` → `mechanism.deck_doors` (or
+`--design old|deck`) switches between v3 and the old v2 tray-only design.
 
 **Classes (team decision, 28 Nov 2026):** A Paper, B Plastic and metal, C Food waste, D General waste, plus Nothing.
 The food-waste angle came from the team's research into Singapore's waste categories. (They first found NEA's
@@ -40,7 +47,8 @@ Students aged about 13–17, learning as they go. When you change code:
 | `sorter_sim.py` | Main program: `Classifier` (AI), `decide()` (safety rule), `BinSim` (physics + servos), `SortCycle` (state machine for one item), `ResultLog` (CSV), window/`panel()`, modes (`interactive`, `test_folder`, `stress`, `record_demo`) |
 | `bin_model.py` | Builds the MuJoCo MJCF XML. Collisions = simple boxes; visuals = STL meshes |
 | `config.json` | All settings (classes → drawers, threshold, servos, friction, items). Change behaviour here first |
-| `meshes/` | 54 STL files + `parts.json` (all bin dimensions in mm, at `bin_scale` 1.0) exported from the CAD model |
+| `meshes/` | 67 STL files + `parts.json` (all bin dimensions in mm, at `bin_scale` 1.0) exported from the CAD model |
+| `cad/` | `bin_cad.py` (CadQuery script that builds the bin; edit sizes here), `export_sim_meshes.py`, STEP + STL files |
 | `model/` | The team's Teachable Machine export (`*.tflite` + `labels.txt`) — not in the repo by default |
 | `test_photos/<class>/` | Test photos the AI was NOT trained on |
 | `runs/` | Output CSVs and videos (generated) |
@@ -70,6 +78,10 @@ After any change to the AI or `decide()`, run `--test test_photos`.
 - At `bin_scale` 1.0: tilt axle z = 200 mm; tray underside 206 mm; divider tops 140 mm; drawer tops 126 mm.
   Every length is multiplied by `bin_scale`; mechanism masses by `bin_scale`³; items are NOT scaled.
 - Max safe tilt is about 45°: further, the tray hits the dividers and position plate (checked in the sim).
+  With the deck, the tipped tray's lowest point is 153 mm at 40° and 148 mm at 45°; deck top is 145 mm.
+- "Is the item still on the tray?" is decided by **contact** with the tray (`BinSim.touching_tray`), not by height.
+  A height test closed the door on items still sliding down the tilted tray (bug found and fixed 28 Nov).
+- The door only closes once the item has dropped below the deck (or after 1.5 s).
 - MuJoCo treats collision meshes as convex hulls, so **collision geometry must stay as primitives**
   (boxes/cylinders). Meshes are visual only (`contype=0`).
 - Friction: MuJoCo uses the higher of two touching geoms' friction. Textbook: a flat item slides at angle θ
@@ -99,6 +111,17 @@ After any change to the AI or `decide()`, run `--test test_photos`.
 
 **3D-print size (`bin_scale` 1.0):** all items pass except round 200 mm bottles, which sometimes roll off the
 open tray ends (37/40 in the latest run). At canteen size the bigger tray fixed this.
+
+**v3 deck + doors vs v2 tray only (stress test, 8 items × 4 drawers):**
+
+| Size | v2 tray only | v3 deck + doors | Wrong drawer (either design) |
+|---|---|---|---|
+| Canteen (2.5) | 160/160 | 160/160 | 0 |
+| 3D-print (1.0) | 159/160 | 78/96 | 0 |
+
+At 3D-print size the deck sits only ~8 mm below the tipped tray, so items as long as the 160 mm tray (200 mm
+bottle, 100 mm takeaway box) catch on the deck: they end up on the closed deck (safe) or jam the tilt motor.
+Fix ideas: more clearance (lower dividers/deck, or raise the axle), bigger doors, or small items only.
 
 **Both sizes:**
 

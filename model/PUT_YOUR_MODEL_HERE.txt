@@ -1,0 +1,5 @@
+Put your Teachable Machine export here:
+  model_unquant.tflite (or model.tflite)
+  labels.txt
+
+Teachable Machine: Export Model -> Tensorflow Lite -> Floating point -> Download my model, then unzip into this folder.
