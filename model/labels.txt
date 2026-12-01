@@ -1,0 +1,4 @@
+0 Paper
+1 Plastic, Metal, and Glass
+2 Food Waste
+3 General Waste
