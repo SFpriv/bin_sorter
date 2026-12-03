@@ -1,0 +1,76 @@
+time,source,true_label,predicted,confidence,decision_section,landed,mechanism_ok,overall_ok,note,peak_pan_torque_nm,peak_tilt_torque_nm
+20:06:51,Plastic and metal/trashnet_glass170.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.303,1.758
+20:06:52,Plastic and metal/trashnet_glass190.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.305,1.818
+20:06:53,Plastic and metal/trashnet_glass191.jpg,Plastic and metal,Plastic and metal,0.999,B,B,True,True,,2.304,1.758
+20:06:55,Plastic and metal/trashnet_glass20.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.305,1.758
+20:06:56,Plastic and metal/trashnet_glass326.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.305,1.758
+20:06:57,Plastic and metal/trashnet_glass373.jpg,Plastic and metal,Plastic and metal,0.998,B,B,True,True,,2.304,1.758
+20:06:58,Plastic and metal/trashnet_glass446.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.790
+20:06:59,Plastic and metal/trashnet_glass47.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.311,1.774
+20:07:01,Plastic and metal/trashnet_metal148.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:02,Plastic and metal/trashnet_metal270.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.306,1.758
+20:07:03,Plastic and metal/trashnet_metal272.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.305,1.758
+20:07:04,Plastic and metal/trashnet_metal298.jpg,Plastic and metal,General waste,1.000,D,D,True,False,,2.291,1.758
+20:07:05,Plastic and metal/trashnet_metal311.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:06,Plastic and metal/trashnet_metal38.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:07,Plastic and metal/trashnet_metal381.jpg,Plastic and metal,General waste,0.576,none,-,,False,Not sure (58% < 70%) - ask a person,0.000,0.082
+20:07:08,Plastic and metal/trashnet_metal41.jpg,Plastic and metal,Plastic and metal,0.991,B,B,True,True,,2.303,1.758
+20:07:09,Plastic and metal/trashnet_plastic209.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:09,Plastic and metal/trashnet_plastic210.jpg,Plastic and metal,Paper,0.946,A,A,True,False,,0.039,1.758
+20:07:10,Plastic and metal/trashnet_plastic247.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:12,Plastic and metal/trashnet_plastic283.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:13,Plastic and metal/trashnet_plastic314.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:14,Plastic and metal/trashnet_plastic336.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.758
+20:07:15,Plastic and metal/trashnet_plastic417.jpg,Plastic and metal,Plastic and metal,1.000,B,B,True,True,,2.304,1.761
+20:07:16,Plastic and metal/trashnet_plastic43.jpg,Plastic and metal,Plastic and metal,0.947,B,B,True,True,,2.305,1.758
+20:07:17,Plastic and metal/trashnet_plastic79.jpg,Plastic and metal,Plastic and metal,0.958,B,B,True,True,,2.305,1.766
+20:07:18,General waste/trashnet_trash101.jpg,General waste,General waste,1.000,D,D,True,True,,2.291,1.758
+20:07:19,General waste/trashnet_trash102.jpg,General waste,Plastic and metal,1.000,B,B,True,False,,2.304,1.758
+20:07:20,General waste/trashnet_trash104.jpg,General waste,Paper,0.980,A,A,True,False,,0.020,1.758
+20:07:21,General waste/trashnet_trash106.jpg,General waste,General waste,1.000,D,D,True,True,,2.292,1.758
+20:07:22,General waste/trashnet_trash115.jpg,General waste,General waste,0.999,D,D,True,True,,2.291,1.758
+20:07:23,General waste/trashnet_trash116.jpg,General waste,Plastic and metal,0.725,B,B,True,False,,2.310,1.765
+20:07:24,General waste/trashnet_trash119.jpg,General waste,General waste,0.936,D,D,True,True,,2.292,1.758
+20:07:25,General waste/trashnet_trash123.jpg,General waste,Paper,0.949,A,A,True,False,,0.029,1.758
+20:07:25,General waste/trashnet_trash13.jpg,General waste,General waste,1.000,D,D,True,True,,2.292,1.758
+20:07:27,General waste/trashnet_trash130.jpg,General waste,General waste,0.987,D,D,True,True,,2.291,1.758
+20:07:27,General waste/trashnet_trash132.jpg,General waste,General waste,0.995,D,D,True,True,,2.292,1.758
+20:07:28,General waste/trashnet_trash137.jpg,General waste,Paper,0.813,A,A,True,False,,0.020,1.758
+20:07:29,General waste/trashnet_trash18.jpg,General waste,General waste,1.000,D,D,True,True,,2.291,1.758
+20:07:30,General waste/trashnet_trash19.jpg,General waste,General waste,1.000,D,D,True,True,,2.291,1.758
+20:07:31,General waste/trashnet_trash32.jpg,General waste,General waste,0.959,D,D,True,True,,2.291,1.758
+20:07:32,General waste/trashnet_trash35.jpg,General waste,Plastic and metal,1.000,B,B,True,False,,2.305,1.759
+20:07:33,General waste/trashnet_trash47.jpg,General waste,Paper,0.951,A,A,True,False,,0.025,1.758
+20:07:33,General waste/trashnet_trash56.jpg,General waste,General waste,0.995,D,D,True,True,,2.291,1.758
+20:07:34,General waste/trashnet_trash6.jpg,General waste,General waste,1.000,D,D,True,True,,2.291,1.758
+20:07:35,General waste/trashnet_trash69.jpg,General waste,Plastic and metal,1.000,B,B,True,False,,2.303,1.758
+20:07:36,General waste/trashnet_trash73.jpg,General waste,General waste,0.962,D,D,True,True,,2.291,1.758
+20:07:37,General waste/trashnet_trash74.jpg,General waste,General waste,0.990,D,D,True,True,,2.292,1.758
+20:07:38,General waste/trashnet_trash9.jpg,General waste,General waste,1.000,D,D,True,True,,2.292,1.758
+20:07:39,General waste/trashnet_trash92.jpg,General waste,Plastic and metal,0.888,B,B,True,False,,2.305,1.758
+20:07:40,General waste/trashnet_trash97.jpg,General waste,General waste,0.930,D,D,True,True,,2.292,1.758
+20:07:40,Paper/trashnet_cardboard139.jpg,Paper,Paper,1.000,A,A,True,True,,0.028,1.758
+20:07:41,Paper/trashnet_cardboard177.jpg,Paper,Paper,1.000,A,A,True,True,,0.019,1.758
+20:07:42,Paper/trashnet_cardboard202.jpg,Paper,Paper,0.999,A,A,True,True,,0.015,1.758
+20:07:42,Paper/trashnet_cardboard220.jpg,Paper,Paper,0.999,A,A,True,True,,0.039,1.758
+20:07:43,Paper/trashnet_cardboard242.jpg,Paper,Paper,0.999,A,A,True,True,,0.017,1.758
+20:07:44,Paper/trashnet_cardboard249.jpg,Paper,Paper,1.000,A,A,True,True,,0.022,1.758
+20:07:45,Paper/trashnet_cardboard299.jpg,Paper,Paper,1.000,A,A,True,True,,0.014,1.758
+20:07:45,Paper/trashnet_cardboard327.jpg,Paper,Paper,1.000,A,A,True,True,,0.034,1.758
+20:07:46,Paper/trashnet_cardboard403.jpg,Paper,Paper,1.000,A,A,True,True,,0.037,1.758
+20:07:46,Paper/trashnet_cardboard83.jpg,Paper,Paper,1.000,A,A,True,True,,0.013,1.758
+20:07:47,Paper/trashnet_cardboard95.jpg,Paper,Plastic and metal,0.998,B,B,True,False,,2.305,1.758
+20:07:48,Paper/trashnet_cardboard99.jpg,Paper,Plastic and metal,0.816,B,B,True,False,,2.305,1.758
+20:07:49,Paper/trashnet_paper100.jpg,Paper,Paper,1.000,A,A,True,True,,0.013,1.758
+20:07:50,Paper/trashnet_paper194.jpg,Paper,Paper,1.000,A,A,True,True,,0.021,1.758
+20:07:50,Paper/trashnet_paper208.jpg,Paper,Paper,1.000,A,A,True,True,,0.047,1.758
+20:07:51,Paper/trashnet_paper304.jpg,Paper,General waste,0.955,D,D,True,False,,2.291,1.758
+20:07:52,Paper/trashnet_paper32.jpg,Paper,Paper,0.994,A,A,True,True,,0.013,1.758
+20:07:53,Paper/trashnet_paper394.jpg,Paper,Plastic and metal,0.994,B,B,True,False,,2.309,1.758
+20:07:54,Paper/trashnet_paper487.jpg,Paper,Plastic and metal,0.897,B,B,True,False,,2.304,1.758
+20:07:55,Paper/trashnet_paper505.jpg,Paper,Paper,0.657,none,-,,False,Not sure (66% < 70%) - ask a person,0.003,0.118
+20:07:55,Paper/trashnet_paper551.jpg,Paper,Paper,1.000,A,A,True,True,,0.029,1.758
+20:07:56,Paper/trashnet_paper562.jpg,Paper,Paper,0.994,A,A,True,True,,0.026,1.758
+20:07:56,Paper/trashnet_paper571.jpg,Paper,Paper,0.977,A,A,True,True,,0.018,1.758
+20:07:57,Paper/trashnet_paper69.jpg,Paper,Paper,1.000,A,A,True,True,,0.032,1.758
+20:07:57,Paper/trashnet_paper77.jpg,Paper,Paper,0.971,A,A,True,True,,0.012,1.758

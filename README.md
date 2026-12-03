@@ -11,6 +11,8 @@ simulation of your v2 bin turns the tray, tips it, and checks which drawer the i
 
 The YAI quest page says simulations are judged the same as hardware builds.
 
+Team plan: [two-week plan with a Gantt chart](docs/two-week-plan.md) (30 Nov to 13 Dec 2026).
+
 **Size:** the simulated bin is canteen size (`bin_scale` 2.5 in `config.json`: 900 mm wide, drop opening about 1 m high,
 four drawers of about 42 L). Items are always real size. Set `bin_scale` to 1.0 to simulate the small 3D-print model.
 
