@@ -64,6 +64,24 @@ Press **1–4** to drop an item into drawer A–D. This checks the physics works
 Why TensorFlow Lite and not Keras? Teachable Machine's Keras `.h5` file often fails to load
 in new TensorFlow versions (the "DepthwiseConv2D groups" error). The TFLite file loads fine.
 
+### Optional: use your SentiSight.ai model instead (online)
+
+SentiSight runs on the SentiSight website, so this needs internet, and each photo is sent there
+(it may use credit). We use it to **compare** with Teachable Machine; Teachable Machine stays the
+demo model because it runs offline.
+
+1. Train a **single-label classification** model on SentiSight with labels named exactly like
+   `config.json` → `classes` (`Paper`, `Plastic and metal`, `Food waste`, `General waste`).
+2. In `config.json` → `sentisight`, fill in `project_id` (the number in brackets next to the project
+   name) and `model_name` (from the "Trained models" menu).
+3. Put your API token (SentiSight → "Wallet" tab) in an environment variable. **Never put it in a file.**
+   ```bash
+   export SENTISIGHT_TOKEN=paste-your-token-here
+   ```
+   It only lasts for that Terminal window.
+4. Add `--ai sentisight` to any command, for example the test table:
+   `python sorter_sim.py --test test_photos --ai sentisight`
+
 ## 4. Run the full loop
 
 | What | Command |

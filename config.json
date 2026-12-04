@@ -3,6 +3,12 @@
   "bin_scale": 2.5,
   "model": "model/model_unquant.tflite",
   "labels": "model/labels.txt",
+  "ai": "teachable_machine",
+  "sentisight": {
+    "_read_me": "Used when ai is \"sentisight\". Project ID and model name are on the SentiSight website. The API token is NOT stored here: set the SENTISIGHT_TOKEN environment variable.",
+    "project_id": "",
+    "model_name": ""
+  },
   "confidence_threshold": 0.7,
   "classes": {
     "Paper": {
