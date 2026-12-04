@@ -129,6 +129,13 @@ class SentiSightClassifier:
         self.url = self.URL.format(project=s["project_id"], model=s["model_name"])
         # SentiSight doesn't send us a list of labels, so use the bin names from config.json
         self.labels = [name for name, e in cfg["classes"].items() if e.get("section")]
+        # SentiSight labels can't have spaces, so "Food_waste" or "FoodWaste" must still find "Food waste"
+        self.names = {self.simple(name): name for name in cfg["classes"]}
+
+    @staticmethod
+    def simple(label):
+        """'Food_waste', 'food-waste', 'FoodWaste' and 'Food waste' all become 'foodwaste'."""
+        return "".join(ch for ch in label.lower() if ch.isalnum())
 
     def predict(self, bgr):
         import urllib.request
@@ -144,7 +151,7 @@ class SentiSightClassifier:
         # Expected answer: a list like [{"label": "Paper", "score": 97.3}, ...], score in percent
         if not isinstance(answer, list) or not all("label" in a and "score" in a for a in answer):
             raise RuntimeError(f"Unexpected answer from SentiSight: {str(answer)[:200]}")
-        ranked = [(a["label"], float(a["score"])) for a in answer]
+        ranked = [(self.names.get(self.simple(a["label"]), a["label"]), float(a["score"])) for a in answer]
         if any(score > 1 for _, score in ranked):              # percent -> 0..1, like Teachable Machine
             ranked = [(label, score / 100) for label, score in ranked]
         return sorted(ranked, key=lambda x: -x[1])

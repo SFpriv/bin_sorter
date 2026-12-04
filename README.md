@@ -70,8 +70,9 @@ SentiSight runs on the SentiSight website, so this needs internet, and each phot
 (it may use credit). We use it to **compare** with Teachable Machine; Teachable Machine stays the
 demo model because it runs offline.
 
-1. Train a **single-label classification** model on SentiSight with labels named exactly like
-   `config.json` → `classes` (`Paper`, `Plastic and metal`, `Food waste`, `General waste`).
+1. Train a **single-label classification** model on SentiSight with one label per bin. SentiSight
+   labels can't contain spaces, so use `Paper`, `Plastic_and_metal`, `Food_waste`, `General_waste`.
+   The code ignores spaces, `_`, `-` and capitals, so these still match `config.json` → `classes`.
 2. In `config.json` → `sentisight`, fill in `project_id` (the number in brackets next to the project
    name) and `model_name` (from the "Trained models" menu).
 3. Put your API token (SentiSight → "Wallet" tab) in an environment variable. **Never put it in a file.**
