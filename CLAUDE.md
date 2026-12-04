@@ -19,7 +19,7 @@ from the centre lines), hinged on its bottom outer edge, swinging **down** 85° 
 motor on the deck by the wall. Only the target door opens. `config.json` → `mechanism.deck_doors` (or
 `--design old|deck`) switches between v3 and the old v2 tray-only design.
 
-**Classes (team decision, 28 Nov 2026):** A Paper, B Plastic and metal, C Food waste, D General waste, plus Nothing.
+**Classes (team decision, 28 Nov 2026):** A Paper, B Plastic, metal and glass (renamed from "Plastic and metal" on 4 Dec 2026; glass was always in this bin), C Food waste, D General waste, plus Nothing.
 The food-waste angle came from the team's research into Singapore's waste categories. (They first found NEA's
 *general waste collector licence* classes A–D; those cover what trucks may carry, e.g. sludge and sewage, so they
 don't suit a camera bin. Only Class B, food waste, carried over.)

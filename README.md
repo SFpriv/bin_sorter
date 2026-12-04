@@ -25,7 +25,7 @@ python sorter_sim.py --stress 5 --design deck   # v3: deck + doors (default)
 python sorter_sim.py --stress 5 --design old    # v2: tray only
 ```
 
-**Classes:** Paper (A), Plastic and metal (B), Food waste (C), General waste (D), plus Nothing.
+**Classes:** Paper (A), Plastic, metal and glass (B), Food waste (C), General waste (D), plus Nothing.
 Separating food waste comes from the team's research into Singapore's waste categories.
 
 ---
@@ -54,7 +54,7 @@ Press **1–4** to drop an item into drawer A–D. This checks the physics works
 ## 3. Train your AI in Teachable Machine
 
 1. teachablemachine.withgoogle.com → **Image Project → Standard image model**
-2. Make one class per bin: **Paper**, **Plastic and metal**, **Food waste**, **General waste**, plus **Nothing**
+2. Make one class per bin: **Paper**, **Plastic, metal and glass**, **Food waste**, **General waste**, plus **Nothing**
    (photos of the empty background).
    The class names must match the names in `config.json` → `classes` **exactly**
    (or change `config.json` to match yours).
@@ -71,7 +71,7 @@ SentiSight runs on the SentiSight website, so this needs internet, and each phot
 demo model because it runs offline.
 
 1. Train a **single-label classification** model on SentiSight with one label per bin. SentiSight
-   labels can't contain spaces, so use `Paper`, `Plastic_and_metal`, `Food_waste`, `General_waste`.
+   labels can't contain spaces, so use `Paper`, `Plastic_metal_and_glass`, `Food_waste`, `General_waste`.
    The code ignores spaces, `_`, `-` and capitals, so these still match `config.json` → `classes`.
 2. In `config.json` → `sentisight`, fill in `project_id` (the number in brackets next to the project
    name) and `model_name` (from the "Trained models" menu).
