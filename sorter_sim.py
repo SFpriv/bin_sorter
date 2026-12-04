@@ -131,6 +131,9 @@ class SentiSightClassifier:
         self.labels = [name for name, e in cfg["classes"].items() if e.get("section")]
         # SentiSight labels can't have spaces, so "Food_waste" or "FoodWaste" must still find "Food waste"
         self.names = {self.simple(name): name for name in cfg["classes"]}
+        # Labels named differently on SentiSight, e.g. "Plastic_and_metal" -> "Plastic, metal and glass"
+        for sentisight_label, name in s.get("label_names", {}).items():
+            self.names[self.simple(sentisight_label)] = name
 
     @staticmethod
     def simple(label):

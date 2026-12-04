@@ -7,7 +7,11 @@
   "sentisight": {
     "_read_me": "Used when ai is \"sentisight\". Project ID and model name are on the SentiSight website. The API token is NOT stored here: set the SENTISIGHT_TOKEN environment variable.",
     "project_id": "",
-    "model_name": ""
+    "model_name": "sl-classification-model-1",
+    "label_names": {
+      "_note": "SentiSight label -> config.json class, when the names differ",
+      "Plastic_and_metal": "Plastic, metal and glass"
+    }
   },
   "confidence_threshold": 0.7,
   "classes": {
