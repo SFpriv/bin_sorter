@@ -1,0 +1,6302 @@
+[
+  {
+    "name": "gd_glass_91.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_97.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_122.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_126.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_141.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_146.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "3.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_147.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_154.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_165.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "82.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "16"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_169.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_182.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_196.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_204.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_232.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_265.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_267.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_284.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_297.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_298.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_320.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_328.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_332.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_341.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_346.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "93.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_357.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_399.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_419.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_505.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_562.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_581.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_593.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_595.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.3"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_609.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_610.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "78.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "21.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_653.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "3.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_657.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_686.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97"
+      },
+      {
+        "label": "Paper",
+        "score": "2.8"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_707.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "3.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_738.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_766.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_774.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_782.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_818.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "94.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "5.5"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_831.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_837.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_857.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_863.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_881.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_900.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_958.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_973.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_983.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1004.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1018.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "67.7"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "25.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "6.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1045.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1047.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1052.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1070.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1075.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1076.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1078.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1082.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1087.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1140.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1152.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "94.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "5.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1208.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1219.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "94"
+      },
+      {
+        "label": "General_waste",
+        "score": "3.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "2.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1227.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "1.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1234.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1265.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "95.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "4.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1303.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1305.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1317.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1327.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98"
+      },
+      {
+        "label": "Food_waste",
+        "score": "1.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1330.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1332.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1363.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1367.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1369.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1399.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "98.7"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "0.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1434.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1460.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1488.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1511.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1515.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1541.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1548.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1550.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1571.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1575.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1576.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1630.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1637.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1680.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1688.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1692.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1718.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1727.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1730.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_glass_1736.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "89.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "10.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_1.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_10.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "93.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "6.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_18.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97"
+      },
+      {
+        "label": "General_waste",
+        "score": "3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_42.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_54.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.5"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_57.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.7"
+      },
+      {
+        "label": "Paper",
+        "score": "2.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_81.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.3"
+      },
+      {
+        "label": "Paper",
+        "score": "3.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_82.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_87.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_90.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_91.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "1.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_99.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0.5"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_104.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "84.4"
+      },
+      {
+        "label": "Paper",
+        "score": "15.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_126.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_146.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_149.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "86.9"
+      },
+      {
+        "label": "Paper",
+        "score": "12.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_176.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98"
+      },
+      {
+        "label": "General_waste",
+        "score": "2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_191.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_207.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "49.9"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "36.8"
+      },
+      {
+        "label": "Paper",
+        "score": "13.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_228.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_236.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_239.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.5"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_258.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_259.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "52"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "48"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_288.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_292.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_311.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_313.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_316.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_318.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_320.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "92.6"
+      },
+      {
+        "label": "Paper",
+        "score": "4.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_332.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_338.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "89.5"
+      },
+      {
+        "label": "Paper",
+        "score": "10.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_350.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_362.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_375.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_378.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_389.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_416.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_428.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "84.7"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "7.8"
+      },
+      {
+        "label": "Paper",
+        "score": "7.5"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_432.jpg",
+    "results": [
+      {
+        "label": "Paper",
+        "score": "59.8"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "40"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_433.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_438.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_443.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_444.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "75.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "15.1"
+      },
+      {
+        "label": "Paper",
+        "score": "9.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_448.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_456.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_461.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_465.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_471.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_500.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_516.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "83.3"
+      },
+      {
+        "label": "Paper",
+        "score": "16.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_521.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_522.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_537.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_542.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_546.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_553.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_559.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_569.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_578.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_583.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "90.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "9.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_597.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.9"
+      },
+      {
+        "label": "Paper",
+        "score": "1.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_605.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "1.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.3"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_613.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_616.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_637.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_650.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_654.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "90"
+      },
+      {
+        "label": "General_waste",
+        "score": "9.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_658.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "81.4"
+      },
+      {
+        "label": "Paper",
+        "score": "15.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_663.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.3"
+      },
+      {
+        "label": "Paper",
+        "score": "1.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_684.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_695.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_701.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_718.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_725.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_726.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_729.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_759.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_763.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_768.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_771.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_776.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_782.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_787.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_809.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_813.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_819.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_822.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.6"
+      },
+      {
+        "label": "Paper",
+        "score": "1.4"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_826.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "90.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "9.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_828.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "54.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "45.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_830.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_832.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.8"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_842.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_852.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.4"
+      },
+      {
+        "label": "Paper",
+        "score": "1.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_864.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98"
+      },
+      {
+        "label": "Paper",
+        "score": "1.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_876.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_877.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_895.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_metal_914.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_7.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_19.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_27.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_38.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_48.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_77.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_106.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_113.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_117.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.5"
+      },
+      {
+        "label": "Paper",
+        "score": "1.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_128.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_133.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_146.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_150.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "95.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.5"
+      },
+      {
+        "label": "Paper",
+        "score": "1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "1"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_157.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_164.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_229.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.4"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_234.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_259.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_270.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_303.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "91.6"
+      },
+      {
+        "label": "Paper",
+        "score": "4.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "3.8"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_361.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_366.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_378.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_379.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.7"
+      },
+      {
+        "label": "Paper",
+        "score": "1.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_389.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_415.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.8"
+      },
+      {
+        "label": "Paper",
+        "score": "1.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_421.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_436.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_438.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_446.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "87"
+      },
+      {
+        "label": "General_waste",
+        "score": "12.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_448.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_459.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_462.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_466.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_490.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.7"
+      },
+      {
+        "label": "Paper",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_496.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_503.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_512.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "68.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "28"
+      },
+      {
+        "label": "Paper",
+        "score": "3.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_526.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_543.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_546.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_549.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_563.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_568.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "58.2"
+      },
+      {
+        "label": "Paper",
+        "score": "41.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_584.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_586.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_590.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "95.7"
+      },
+      {
+        "label": "Paper",
+        "score": "3.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_626.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_652.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_660.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "98.8"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "1.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_680.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_687.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "53.8"
+      },
+      {
+        "label": "Paper",
+        "score": "44.8"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "1.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_696.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "72.9"
+      },
+      {
+        "label": "Paper",
+        "score": "27.1"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_703.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "91.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "7.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_710.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_714.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_731.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_734.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_745.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_786.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "87"
+      },
+      {
+        "label": "Paper",
+        "score": "13"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_800.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_809.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_824.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_841.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "88.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "8.4"
+      },
+      {
+        "label": "Paper",
+        "score": "2.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.7"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_864.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_872.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_894.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_907.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.5"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_953.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_964.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_966.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_988.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.2"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.4"
+      },
+      {
+        "label": "Paper",
+        "score": "1.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1010.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "93.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "6.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1039.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1055.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1102.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "88.6"
+      },
+      {
+        "label": "General_waste",
+        "score": "11.3"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1133.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1162.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "95.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "4.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1176.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1225.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.9"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1256.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1269.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "92"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "8"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1283.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1289.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1312.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1317.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1344.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1364.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1433.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1447.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1457.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.3"
+      },
+      {
+        "label": "Paper",
+        "score": "0.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1458.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1481.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "97.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "2.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.1"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1490.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.9"
+      },
+      {
+        "label": "Paper",
+        "score": "1.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1518.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1522.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1545.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1571.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1576.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "gd_plastic_1581.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "93.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "5.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.9"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  }
+]

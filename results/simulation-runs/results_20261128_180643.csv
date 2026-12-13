@@ -1,0 +1,15 @@
+time,source,true_label,predicted,confidence,decision_section,landed,mechanism_ok,overall_ok,note,peak_pan_torque_nm,peak_tilt_torque_nm
+18:06:51,manual,,MANUAL: Paper,1.000,A,A,True,,,0.002,0.186
+18:06:55,manual,,MANUAL: Plastic,1.000,B,B,True,,,0.168,0.180
+18:06:58,manual,,MANUAL: Metal,1.000,C,C,True,,,0.001,0.166
+18:07:01,manual,,MANUAL: General waste,1.000,D,D,True,,,0.165,0.162
+18:07:05,manual,,MANUAL: Metal,1.000,C,C,True,,,0.012,0.167
+18:07:08,manual,,MANUAL: Metal,1.000,C,elsewhere,False,,fell outside the drawers,0.012,0.169
+18:07:14,manual,,MANUAL: Metal,1.000,C,elsewhere,False,,fell outside the drawers,0.016,0.178
+18:07:18,manual,,MANUAL: Metal,1.000,C,elsewhere,False,,fell outside the drawers,0.095,0.611
+18:07:32,manual,,MANUAL: Paper,1.000,A,A,True,,,0.007,0.193
+18:07:34,manual,,MANUAL: Paper,1.000,A,A,True,,,0.003,0.181
+18:07:36,manual,,MANUAL: Paper,1.000,A,A,True,,,0.002,0.181
+18:07:39,manual,,MANUAL: Plastic,1.000,B,B,True,,,0.168,0.207
+18:07:45,manual,,MANUAL: Plastic,1.000,B,elsewhere,False,,fell outside the drawers,0.900,0.900
+18:07:51,manual,,MANUAL: Plastic,1.000,B,elsewhere,False,,fell outside the drawers,0.900,0.900

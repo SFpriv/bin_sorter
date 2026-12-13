@@ -1,0 +1,2 @@
+time,source,true_label,predicted,confidence,decision_section,landed,mechanism_ok,overall_ok,note,peak_pan_torque_nm,peak_tilt_torque_nm
+22:00:47,manual,,MANUAL: Paper,1.000,A,A,True,,,0.002,0.186

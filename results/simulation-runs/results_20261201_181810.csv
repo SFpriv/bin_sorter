@@ -1,0 +1,6 @@
+time,source,true_label,predicted,confidence,decision_section,landed,mechanism_ok,overall_ok,note,peak_pan_torque_nm,peak_tilt_torque_nm
+18:18:18,manual,,MANUAL: Paper,1.000,A,A,True,,,0.013,1.758
+18:18:27,manual,,MANUAL: Plastic and metal,1.000,B,B,True,,,2.302,1.791
+18:18:32,manual,,MANUAL: Food waste,1.000,C,C,True,,,0.067,1.758
+18:18:43,manual,,MANUAL: General waste,1.000,D,D,True,,,2.292,1.758
+18:18:54,manual,,MANUAL: Plastic and metal,1.000,B,B,True,,,2.304,1.788

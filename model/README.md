@@ -16,7 +16,7 @@ Still missing: a `Nothing` class (empty tray).
 ## Test results (`python sorter_sim.py --test test_photos`, 3 Dec 2026)
 
 75 TrashNet test photos (25 each: Paper, Plastic, metal and glass, General waste). No Food waste test photos yet.
-Confidence threshold 70%. Full tables: `../docs/test-results/`.
+Confidence threshold 70%. Full tables: `../results/model-tests/`.
 
 | | Model v1 (1 Dec) | Model v2 (3 Dec) |
 |---|---|---|

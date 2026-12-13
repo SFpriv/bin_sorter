@@ -106,14 +106,14 @@ The first webcam run asks for camera permission. If it doesn't work:
 |---|---|
 | SPACE | take photo (webcam) / next photo (folder) |
 | 1–4 | manual drop into A–D (logged as MANUAL, not AI) |
-| R | start / stop recording a video into `runs/` |
+| R | start / stop recording a video into the results folder (see below) |
 | A / D, W / S, Z / X | turn, tilt and zoom the 3D view |
 | V | hide / show the see-through walls |
 | Q | quit |
 
 ## 5. Results (for your test table and process log)
 
-Every run saves a CSV in `runs/`:
+Every run saves a CSV in the folder set by `config.json` → `runs_folder` (on our Mac: `5 Results and logs/simulation-runs` in the master folder), or in `runs/` if that folder doesn't exist:
 
 | Column | Meaning |
 |---|---|

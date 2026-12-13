@@ -518,6 +518,16 @@ def stamp():
     return dt.datetime.now().strftime("%Y%m%d_%H%M%S")
 
 
+def runs_dir(cfg):
+    """Where result CSVs and videos go: config.json "runs_folder" if that folder exists, else runs/ here.
+
+    On our Mac it is "5 Results and logs/simulation-runs" in the master folder. On a computer
+    without that folder (e.g. a fresh copy from GitHub), results still go into runs/.
+    """
+    folder = os.path.normpath(os.path.join(HERE, cfg.get("runs_folder", "runs")))
+    return folder if os.path.isdir(folder) else os.path.join(HERE, "runs")
+
+
 def list_images(folder):
     out = []
     for root, _, files in os.walk(folder):
@@ -668,7 +678,7 @@ def interactive(args, cfg):
         mode = "manual (no AI)"
     if clf is None:
         mode = "manual (no AI)"
-    log = ResultLog(os.path.join(HERE, "runs", f"results_{stamp()}.csv"))
+    log = ResultLog(os.path.join(runs_dir(cfg), f"results_{stamp()}.csv"))
     win = "Bin sorter simulation"
     cv2.namedWindow(win, cv2.WINDOW_AUTOSIZE)
     photo, dec, ranked, cycle, writer = None, None, None, None, None
@@ -723,9 +733,9 @@ def interactive(args, cfg):
                     sim.m.geom_rgba[g][3] = 0.0 if a > 0.05 else cfg["view"]["wall_opacity"]
         elif key == ord("r"):
             if writer is None:
-                path = os.path.join(HERE, "runs", f"video_{stamp()}.mp4")
+                path = os.path.join(runs_dir(cfg), f"video_{stamp()}.mp4")
                 writer = video_writer(path, fps, (out.shape[1], out.shape[0]))
-                msg = f"Recording to runs/{os.path.basename(path)}"
+                msg = f"Recording to {path}"
             else:
                 writer.release()
                 writer = None
@@ -741,7 +751,7 @@ def interactive(args, cfg):
                 msg = "No AI model loaded: use keys 1-4"
             elif images:
                 if img_i >= len(images):
-                    msg = "All photos done - results saved in runs/"
+                    msg = f"All photos done - results saved in {os.path.dirname(log.path)}"
                     if args.auto:
                         break
                     continue
@@ -774,7 +784,7 @@ def test_folder(args, cfg):
         sys.exit("Put test photos in sub-folders named after each class, e.g. test/Paper/*.jpg")
     sim = BinSim(cfg)
     rng = random.Random(args.seed)
-    log = ResultLog(os.path.join(HERE, "runs", f"test_{stamp()}.csv"))
+    log = ResultLog(os.path.join(runs_dir(cfg), f"test_{stamp()}.csv"))
     print(f"Testing {len(images)} photos ...")
     for i, (path, true_label) in enumerate(images, 1):
         ranked = clf.predict(cv2.imread(path))
@@ -824,7 +834,7 @@ def stress(args, cfg):
         cfg["physics"]["tray_friction"] = args.friction
     sim = BinSim(cfg)
     rng = random.Random(args.seed)
-    log = ResultLog(os.path.join(HERE, "runs", f"stress_{stamp()}.csv"))
+    log = ResultLog(os.path.join(runs_dir(cfg), f"stress_{stamp()}.csv"))
     lim = cfg["servo"]
     print(f"Stress test: {args.stress} drops per item per section "
           f"(mass x{args.mass_scale}, friction {'config' if args.friction is None else args.friction})\n")
