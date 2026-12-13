@@ -1,0 +1,527 @@
+[
+  {
+    "name": "trashnet_glass20.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass47.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass170.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass190.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass191.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96.7"
+      },
+      {
+        "label": "General_waste",
+        "score": "3.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass326.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass373.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "58.6"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "40.6"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0.8"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_glass446.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal38.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal41.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "94.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "5"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal148.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.5"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.4"
+      },
+      {
+        "label": "Paper",
+        "score": "0.1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal270.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal272.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "96"
+      },
+      {
+        "label": "General_waste",
+        "score": "4"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal298.jpg",
+    "results": [
+      {
+        "label": "General_waste",
+        "score": "61.2"
+      },
+      {
+        "label": "Plastic_and_metal",
+        "score": "38.6"
+      },
+      {
+        "label": "Paper",
+        "score": "0.2"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal311.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "98.9"
+      },
+      {
+        "label": "Paper",
+        "score": "1"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_metal381.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "87.3"
+      },
+      {
+        "label": "Paper",
+        "score": "11.1"
+      },
+      {
+        "label": "General_waste",
+        "score": "1.5"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic43.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic79.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic209.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.8"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.2"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic210.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "80.6"
+      },
+      {
+        "label": "Paper",
+        "score": "18.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.4"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic247.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.9"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.1"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic283.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic314.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic336.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "99.3"
+      },
+      {
+        "label": "General_waste",
+        "score": "0.7"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      }
+    ]
+  },
+  {
+    "name": "trashnet_plastic417.jpg",
+    "results": [
+      {
+        "label": "Plastic_and_metal",
+        "score": "100"
+      },
+      {
+        "label": "Paper",
+        "score": "0"
+      },
+      {
+        "label": "General_waste",
+        "score": "0"
+      },
+      {
+        "label": "Food_waste",
+        "score": "0"
+      }
+    ]
+  }
+]

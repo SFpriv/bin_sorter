@@ -1,0 +1,151 @@
+photo,true_label,raw_label,predicted,confidence,second,second_conf,p_Paper,"p_Plastic, metal and glass",p_Food waste,p_General waste
+Food waste/gd_biological_116.jpg,Food waste,Food Waste,Food waste,0.999,General waste,0.001,0.000,0.000,0.999,0.001
+Food waste/gd_biological_122.jpg,Food waste,Food Waste,Food waste,0.933,General waste,0.067,0.000,0.000,0.933,0.067
+Food waste/gd_biological_126.jpg,Food waste,Food Waste,Food waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_131.jpg,Food waste,General Waste,General waste,0.476,Paper,0.413,0.413,0.041,0.070,0.476
+Food waste/gd_biological_135.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.950,Food waste,0.050,0.000,0.950,0.050,0.000
+Food waste/gd_biological_136.jpg,Food waste,Food Waste,Food waste,0.998,"Plastic, metal and glass",0.002,0.000,0.002,0.998,0.000
+Food waste/gd_biological_140.jpg,Food waste,Food Waste,Food waste,0.981,"Plastic, metal and glass",0.019,0.000,0.019,0.981,0.000
+Food waste/gd_biological_142.jpg,Food waste,Food Waste,Food waste,0.898,General waste,0.102,0.000,0.000,0.898,0.102
+Food waste/gd_biological_144.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_147.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.933,General waste,0.066,0.000,0.933,0.001,0.066
+Food waste/gd_biological_15.jpg,Food waste,Food Waste,Food waste,0.784,"Plastic, metal and glass",0.210,0.005,0.210,0.784,0.001
+Food waste/gd_biological_151.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_152.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_160.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_162.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_165.jpg,Food waste,Paper,Paper,0.849,Food waste,0.150,0.849,0.000,0.150,0.001
+Food waste/gd_biological_170.jpg,Food waste,Food Waste,Food waste,0.999,"Plastic, metal and glass",0.001,0.000,0.001,0.999,0.000
+Food waste/gd_biological_173.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_182.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_185.jpg,Food waste,Food Waste,Food waste,0.998,"Plastic, metal and glass",0.001,0.000,0.001,0.998,0.001
+Food waste/gd_biological_188.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_192.jpg,Food waste,Food Waste,Food waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_193.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_199.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_201.jpg,Food waste,Food Waste,Food waste,0.788,"Plastic, metal and glass",0.179,0.000,0.179,0.788,0.033
+Food waste/gd_biological_209.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_214.jpg,Food waste,Food Waste,Food waste,0.865,General waste,0.135,0.000,0.000,0.865,0.135
+Food waste/gd_biological_218.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_221.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Paper,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_230.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_232.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.519,General waste,0.415,0.006,0.519,0.060,0.415
+Food waste/gd_biological_238.jpg,Food waste,General Waste,General waste,0.999,Food waste,0.001,0.000,0.000,0.001,0.999
+Food waste/gd_biological_241.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_243.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.526,Paper,0.256,0.256,0.526,0.217,0.000
+Food waste/gd_biological_245.jpg,Food waste,Food Waste,Food waste,0.817,General waste,0.166,0.000,0.017,0.817,0.166
+Food waste/gd_biological_259.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.956,Food waste,0.044,0.000,0.956,0.044,0.000
+Food waste/gd_biological_261.jpg,Food waste,General Waste,General waste,0.981,Food waste,0.019,0.000,0.000,0.019,0.981
+Food waste/gd_biological_264.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_266.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_267.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_270.jpg,Food waste,General Waste,General waste,0.964,Paper,0.018,0.018,0.018,0.000,0.964
+Food waste/gd_biological_271.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_277.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_284.jpg,Food waste,Food Waste,Food waste,0.900,"Plastic, metal and glass",0.100,0.000,0.100,0.900,0.000
+Food waste/gd_biological_288.jpg,Food waste,General Waste,General waste,0.998,"Plastic, metal and glass",0.002,0.000,0.002,0.000,0.998
+Food waste/gd_biological_299.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_3.jpg,Food waste,Food Waste,Food waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_302.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_303.jpg,Food waste,Food Waste,Food waste,0.978,General waste,0.022,0.000,0.000,0.978,0.022
+Food waste/gd_biological_304.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_305.jpg,Food waste,Paper,Paper,0.927,Food waste,0.044,0.927,0.029,0.044,0.000
+Food waste/gd_biological_31.jpg,Food waste,Food Waste,Food waste,0.985,General waste,0.015,0.000,0.000,0.985,0.015
+Food waste/gd_biological_310.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_320.jpg,Food waste,Food Waste,Food waste,0.998,General waste,0.002,0.000,0.000,0.998,0.002
+Food waste/gd_biological_323.jpg,Food waste,General Waste,General waste,0.752,Food waste,0.248,0.000,0.000,0.248,0.752
+Food waste/gd_biological_329.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_33.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Paper,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_344.jpg,Food waste,Paper,Paper,0.890,General waste,0.104,0.890,0.002,0.004,0.104
+Food waste/gd_biological_351.jpg,Food waste,Food Waste,Food waste,0.999,Paper,0.001,0.001,0.000,0.999,0.000
+Food waste/gd_biological_353.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_356.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_361.jpg,Food waste,General Waste,General waste,0.909,Paper,0.091,0.091,0.000,0.000,0.909
+Food waste/gd_biological_366.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_369.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.999,Paper,0.001,0.001,0.999,0.000,0.000
+Food waste/gd_biological_37.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_374.jpg,Food waste,Food Waste,Food waste,0.998,General waste,0.002,0.000,0.000,0.998,0.002
+Food waste/gd_biological_377.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.998,General waste,0.002,0.000,0.998,0.000,0.002
+Food waste/gd_biological_382.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_385.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_387.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_4.jpg,Food waste,Food Waste,Food waste,0.999,"Plastic, metal and glass",0.001,0.000,0.001,0.999,0.000
+Food waste/gd_biological_40.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_401.jpg,Food waste,Food Waste,Food waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_407.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_419.jpg,Food waste,Food Waste,Food waste,0.990,General waste,0.010,0.000,0.000,0.990,0.010
+Food waste/gd_biological_425.jpg,Food waste,General Waste,General waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,0.000,1.000
+Food waste/gd_biological_436.jpg,Food waste,Food Waste,Food waste,0.633,"Plastic, metal and glass",0.276,0.000,0.276,0.633,0.092
+Food waste/gd_biological_437.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_44.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_441.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_442.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_443.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_449.jpg,Food waste,Food Waste,Food waste,0.945,"Plastic, metal and glass",0.055,0.000,0.055,0.945,0.000
+Food waste/gd_biological_45.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.993,Food waste,0.007,0.000,0.993,0.007,0.000
+Food waste/gd_biological_452.jpg,Food waste,Food Waste,Food waste,0.955,Paper,0.039,0.039,0.000,0.955,0.006
+Food waste/gd_biological_456.jpg,Food waste,Food Waste,Food waste,0.907,"Plastic, metal and glass",0.093,0.000,0.093,0.907,0.000
+Food waste/gd_biological_457.jpg,Food waste,Paper,Paper,0.705,Food waste,0.294,0.705,0.000,0.294,0.001
+Food waste/gd_biological_461.jpg,Food waste,Food Waste,Food waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_463.jpg,Food waste,Food Waste,Food waste,0.937,Paper,0.048,0.048,0.015,0.937,0.000
+Food waste/gd_biological_472.jpg,Food waste,General Waste,General waste,0.500,"Plastic, metal and glass",0.426,0.055,0.426,0.018,0.500
+Food waste/gd_biological_476.jpg,Food waste,Food Waste,Food waste,0.892,Paper,0.107,0.107,0.000,0.892,0.000
+Food waste/gd_biological_483.jpg,Food waste,Food Waste,Food waste,0.995,"Plastic, metal and glass",0.004,0.000,0.004,0.995,0.001
+Food waste/gd_biological_487.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_500.jpg,Food waste,Food Waste,Food waste,0.996,General waste,0.004,0.000,0.000,0.996,0.004
+Food waste/gd_biological_504.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_510.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_511.jpg,Food waste,Paper,Paper,0.991,General waste,0.006,0.991,0.002,0.001,0.006
+Food waste/gd_biological_515.jpg,Food waste,Paper,Paper,1.000,General waste,0.000,1.000,0.000,0.000,0.000
+Food waste/gd_biological_531.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_534.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.693,Food waste,0.214,0.094,0.693,0.214,0.000
+Food waste/gd_biological_536.jpg,Food waste,Food Waste,Food waste,0.985,General waste,0.014,0.000,0.000,0.985,0.014
+Food waste/gd_biological_537.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.916,Paper,0.082,0.082,0.916,0.000,0.001
+Food waste/gd_biological_541.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_546.jpg,Food waste,Food Waste,Food waste,0.990,Paper,0.007,0.007,0.003,0.990,0.000
+Food waste/gd_biological_547.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_550.jpg,Food waste,Food Waste,Food waste,0.993,Paper,0.005,0.005,0.000,0.993,0.002
+Food waste/gd_biological_558.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_564.jpg,Food waste,Paper,Paper,1.000,"Plastic, metal and glass",0.000,1.000,0.000,0.000,0.000
+Food waste/gd_biological_565.jpg,Food waste,Food Waste,Food waste,0.741,Paper,0.253,0.253,0.005,0.741,0.000
+Food waste/gd_biological_569.jpg,Food waste,Paper,Paper,0.906,"Plastic, metal and glass",0.094,0.906,0.094,0.000,0.000
+Food waste/gd_biological_570.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_571.jpg,Food waste,Food Waste,Food waste,0.966,General waste,0.034,0.000,0.000,0.966,0.034
+Food waste/gd_biological_579.jpg,Food waste,Food Waste,Food waste,0.761,Paper,0.239,0.239,0.000,0.761,0.000
+Food waste/gd_biological_580.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_585.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_593.jpg,Food waste,Paper,Paper,0.444,General waste,0.415,0.444,0.106,0.034,0.415
+Food waste/gd_biological_596.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_599.jpg,Food waste,Food Waste,Food waste,0.998,General waste,0.002,0.000,0.000,0.998,0.002
+Food waste/gd_biological_6.jpg,Food waste,Food Waste,Food waste,0.990,General waste,0.010,0.000,0.000,0.990,0.010
+Food waste/gd_biological_601.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.998,Food waste,0.002,0.000,0.998,0.002,0.000
+Food waste/gd_biological_605.jpg,Food waste,Paper,Paper,0.999,"Plastic, metal and glass",0.001,0.999,0.001,0.000,0.000
+Food waste/gd_biological_610.jpg,Food waste,Food Waste,Food waste,0.966,"Plastic, metal and glass",0.034,0.000,0.034,0.966,0.000
+Food waste/gd_biological_619.jpg,Food waste,General Waste,General waste,0.999,Food waste,0.001,0.000,0.000,0.001,0.999
+Food waste/gd_biological_622.jpg,Food waste,Food Waste,Food waste,0.568,General waste,0.420,0.012,0.000,0.568,0.420
+Food waste/gd_biological_625.jpg,Food waste,Paper,Paper,0.847,Food waste,0.147,0.847,0.000,0.147,0.006
+Food waste/gd_biological_627.jpg,Food waste,General Waste,General waste,0.788,"Plastic, metal and glass",0.207,0.000,0.207,0.005,0.788
+Food waste/gd_biological_628.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.997,General waste,0.003,0.000,0.997,0.000,0.003
+Food waste/gd_biological_632.jpg,Food waste,General Waste,General waste,0.991,"Plastic, metal and glass",0.009,0.000,0.009,0.000,0.991
+Food waste/gd_biological_643.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.700,Food waste,0.122,0.068,0.700,0.122,0.111
+Food waste/gd_biological_647.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_650.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.853,Food waste,0.086,0.058,0.853,0.086,0.003
+Food waste/gd_biological_652.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",1.000,Paper,0.000,0.000,1.000,0.000,0.000
+Food waste/gd_biological_655.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_658.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.998,General waste,0.002,0.000,0.998,0.000,0.002
+Food waste/gd_biological_664.jpg,Food waste,Food Waste,Food waste,0.968,Paper,0.032,0.032,0.000,0.968,0.000
+Food waste/gd_biological_666.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.998,General waste,0.002,0.000,0.998,0.000,0.002
+Food waste/gd_biological_669.jpg,Food waste,Paper,Paper,0.566,"Plastic, metal and glass",0.291,0.566,0.291,0.143,0.000
+Food waste/gd_biological_671.jpg,Food waste,General Waste,General waste,0.999,Food waste,0.001,0.001,0.000,0.001,0.999
+Food waste/gd_biological_676.jpg,Food waste,Food Waste,Food waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_682.jpg,Food waste,Food Waste,Food waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_684.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_689.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_692.jpg,Food waste,Food Waste,Food waste,0.904,"Plastic, metal and glass",0.096,0.000,0.096,0.904,0.000
+Food waste/gd_biological_693.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.990,Food waste,0.010,0.000,0.990,0.010,0.000
+Food waste/gd_biological_71.jpg,Food waste,General Waste,General waste,0.999,Food waste,0.001,0.000,0.000,0.001,0.999
+Food waste/gd_biological_73.jpg,Food waste,Food Waste,Food waste,1.000,General waste,0.000,0.000,0.000,1.000,0.000
+Food waste/gd_biological_76.jpg,Food waste,Food Waste,Food waste,0.989,"Plastic, metal and glass",0.011,0.000,0.011,0.989,0.000
+Food waste/gd_biological_80.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.998,Food waste,0.002,0.000,0.998,0.002,0.000
+Food waste/gd_biological_87.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.999,General waste,0.001,0.000,0.999,0.000,0.001
+Food waste/gd_biological_95.jpg,Food waste,"Plastic, Metal, and Glass","Plastic, metal and glass",0.984,General waste,0.015,0.001,0.984,0.001,0.015

@@ -1,0 +1,241 @@
+time,source,true_label,predicted,confidence,decision_section,landed,mechanism_ok,overall_ok,note,peak_pan_torque_nm,peak_tilt_torque_nm
+13:04:15,stress:can,,can,1.000,A,A,True,,missed the tray while dropping,0.003,0.014
+13:04:15,stress:can,,can,1.000,A,A,True,,,0.002,0.168
+13:04:16,stress:can,,can,1.000,A,A,True,,,0.001,0.162
+13:04:16,stress:can,,can,1.000,A,A,True,,,0.003,0.163
+13:04:16,stress:can,,can,1.000,A,A,True,,,0.002,0.167
+13:04:16,stress:can,,can,1.000,A,A,True,,,0.001,0.162
+13:04:17,stress:can,,can,1.000,A,A,True,,,0.002,0.162
+13:04:17,stress:can,,can,1.000,A,A,True,,,0.003,0.165
+13:04:17,stress:can,,can,1.000,A,A,True,,,0.001,0.162
+13:04:17,stress:can,,can,1.000,A,A,True,,,0.004,0.165
+13:04:18,stress:can,,can,1.000,B,B,True,,,0.166,0.164
+13:04:18,stress:can,,can,1.000,B,A,False,,missed the tray while dropping,0.002,0.016
+13:04:18,stress:can,,can,1.000,B,B,True,,,0.166,0.161
+13:04:19,stress:can,,can,1.000,B,B,True,,,0.166,0.164
+13:04:19,stress:can,,can,1.000,B,B,True,,,0.166,0.168
+13:04:19,stress:can,,can,1.000,B,D,False,,,0.166,0.168
+13:04:19,stress:can,,can,1.000,B,B,True,,,0.165,0.167
+13:04:20,stress:can,,can,1.000,B,B,True,,,0.166,0.169
+13:04:20,stress:can,,can,1.000,B,B,True,,,0.166,0.162
+13:04:20,stress:can,,can,1.000,B,B,True,,,0.165,0.162
+13:04:21,stress:can,,can,1.000,C,C,True,,,0.002,0.162
+13:04:21,stress:can,,can,1.000,C,C,True,,,0.003,0.165
+13:04:21,stress:can,,can,1.000,C,A,False,,missed the tray while dropping,0.002,0.017
+13:04:21,stress:can,,can,1.000,C,C,True,,missed the tray while dropping,0.002,0.015
+13:04:21,stress:can,,can,1.000,C,C,True,,,0.004,0.168
+13:04:22,stress:can,,can,1.000,C,C,True,,,0.002,0.168
+13:04:22,stress:can,,can,1.000,C,C,True,,,0.001,0.165
+13:04:22,stress:can,,can,1.000,C,C,True,,,0.003,0.168
+13:04:22,stress:can,,can,1.000,C,C,True,,,0.003,0.162
+13:04:23,stress:can,,can,1.000,C,C,True,,,0.001,0.166
+13:04:23,stress:can,,can,1.000,D,D,True,,,0.165,0.163
+13:04:23,stress:can,,can,1.000,D,D,True,,,0.166,0.164
+13:04:24,stress:can,,can,1.000,D,D,True,,,0.165,0.165
+13:04:24,stress:can,,can,1.000,D,B,False,,,0.165,0.209
+13:04:24,stress:can,,can,1.000,D,D,True,,,0.165,0.161
+13:04:25,stress:can,,can,1.000,D,D,True,,,0.166,0.168
+13:04:25,stress:can,,can,1.000,D,D,True,,,0.166,0.164
+13:04:25,stress:can,,can,1.000,D,C,False,,missed the tray while dropping,0.002,0.017
+13:04:25,stress:can,,can,1.000,D,D,True,,,0.166,0.161
+13:04:26,stress:can,,can,1.000,D,D,True,,,0.166,0.163
+13:04:26,stress:bottle,,bottle,1.000,A,A,True,,,0.013,0.174
+13:04:26,stress:bottle,,bottle,1.000,A,A,True,,,0.020,0.172
+13:04:26,stress:bottle,,bottle,1.000,A,elsewhere,False,,fell outside the drawers,0.328,0.312
+13:04:26,stress:bottle,,bottle,1.000,A,elsewhere,False,,fell outside the drawers,0.332,0.346
+13:04:27,stress:bottle,,bottle,1.000,A,A,True,,,0.004,0.161
+13:04:27,stress:bottle,,bottle,1.000,A,elsewhere,False,,fell outside the drawers,0.153,0.162
+13:04:27,stress:bottle,,bottle,1.000,A,A,True,,,0.006,0.171
+13:04:27,stress:bottle,,bottle,1.000,A,A,True,,,0.004,0.161
+13:04:28,stress:bottle,,bottle,1.000,A,A,True,,,0.012,0.173
+13:04:28,stress:bottle,,bottle,1.000,A,A,True,,,0.005,0.172
+13:04:28,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.184
+13:04:28,stress:bottle,,bottle,1.000,B,B,True,,,0.167,0.168
+13:04:29,stress:bottle,,bottle,1.000,B,elsewhere,False,,fell outside the drawers,0.182,0.172
+13:04:29,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.179
+13:04:29,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.263
+13:04:30,stress:bottle,,bottle,1.000,B,B,True,,,0.167,0.174
+13:04:30,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.161
+13:04:30,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.176
+13:04:30,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.179
+13:04:31,stress:bottle,,bottle,1.000,B,B,True,,,0.168,0.161
+13:04:31,stress:bottle,,bottle,1.000,C,C,True,,,0.010,0.178
+13:04:31,stress:bottle,,bottle,1.000,C,C,True,,,0.014,0.171
+13:04:31,stress:bottle,,bottle,1.000,C,C,True,,,0.014,0.171
+13:04:31,stress:bottle,,bottle,1.000,C,C,True,,,0.015,0.177
+13:04:32,stress:bottle,,bottle,1.000,C,C,True,,,0.005,0.161
+13:04:32,stress:bottle,,bottle,1.000,C,C,True,,,0.014,0.161
+13:04:32,stress:bottle,,bottle,1.000,C,C,True,,,0.013,0.162
+13:04:32,stress:bottle,,bottle,1.000,C,C,True,,,0.008,0.162
+13:04:32,stress:bottle,,bottle,1.000,C,C,True,,,0.014,0.172
+13:04:33,stress:bottle,,bottle,1.000,C,C,True,,,0.016,0.174
+13:04:33,stress:bottle,,bottle,1.000,D,D,True,,,0.167,0.174
+13:04:33,stress:bottle,,bottle,1.000,D,elsewhere,False,,missed the tray while dropping,0.024,0.060
+13:04:33,stress:bottle,,bottle,1.000,D,D,True,,,0.168,0.172
+13:04:34,stress:bottle,,bottle,1.000,D,D,True,,,0.167,0.171
+13:04:34,stress:bottle,,bottle,1.000,D,D,True,,,0.167,0.174
+13:04:34,stress:bottle,,bottle,1.000,D,D,True,,,0.168,0.175
+13:04:35,stress:bottle,,bottle,1.000,D,elsewhere,False,,fell outside the drawers,0.168,0.161
+13:04:35,stress:bottle,,bottle,1.000,D,elsewhere,False,,fell outside the drawers,0.168,0.162
+13:04:35,stress:bottle,,bottle,1.000,D,elsewhere,False,,fell outside the drawers,0.168,0.161
+13:04:36,stress:bottle,,bottle,1.000,D,D,True,,,0.169,0.174
+13:04:36,stress:carton,,carton,1.000,A,A,True,,missed the tray while dropping,0.032,0.027
+13:04:36,stress:carton,,carton,1.000,A,A,True,,,0.006,0.161
+13:04:36,stress:carton,,carton,1.000,A,A,True,,,0.006,0.177
+13:04:36,stress:carton,,carton,1.000,A,A,True,,,0.006,0.182
+13:04:37,stress:carton,,carton,1.000,A,A,True,,,0.009,0.171
+13:04:37,stress:carton,,carton,1.000,A,A,True,,,0.005,0.164
+13:04:37,stress:carton,,carton,1.000,A,A,True,,,0.011,0.175
+13:04:37,stress:carton,,carton,1.000,A,A,True,,,0.003,0.161
+13:04:37,stress:carton,,carton,1.000,A,A,True,,,0.008,0.173
+13:04:38,stress:carton,,carton,1.000,A,A,True,,,0.008,0.161
+13:04:38,stress:carton,,carton,1.000,B,B,True,,,0.167,0.180
+13:04:38,stress:carton,,carton,1.000,B,B,True,,,0.166,0.180
+13:04:38,stress:carton,,carton,1.000,B,B,True,,,0.167,0.161
+13:04:39,stress:carton,,carton,1.000,B,B,True,,,0.167,0.164
+13:04:39,stress:carton,,carton,1.000,B,B,True,,,0.166,0.175
+13:04:39,stress:carton,,carton,1.000,B,B,True,,,0.167,0.169
+13:04:39,stress:carton,,carton,1.000,B,B,True,,,0.167,0.175
+13:04:40,stress:carton,,carton,1.000,B,B,True,,,0.167,0.161
+13:04:40,stress:carton,,carton,1.000,B,B,True,,,0.168,0.167
+13:04:40,stress:carton,,carton,1.000,B,B,True,,,0.167,0.177
+13:04:40,stress:carton,,carton,1.000,C,C,True,,,0.011,0.168
+13:04:41,stress:carton,,carton,1.000,C,C,True,,,0.004,0.176
+13:04:41,stress:carton,,carton,1.000,C,C,True,,,0.003,0.164
+13:04:41,stress:carton,,carton,1.000,C,C,True,,,0.014,0.177
+13:04:41,stress:carton,,carton,1.000,C,C,True,,,0.011,0.170
+13:04:41,stress:carton,,carton,1.000,C,C,True,,,0.009,0.161
+13:04:42,stress:carton,,carton,1.000,C,C,True,,,0.006,0.179
+13:04:42,stress:carton,,carton,1.000,C,C,True,,,0.003,0.181
+13:04:42,stress:carton,,carton,1.000,C,C,True,,,0.009,0.176
+13:04:42,stress:carton,,carton,1.000,C,C,True,,missed the tray while dropping,0.004,0.036
+13:04:42,stress:carton,,carton,1.000,D,D,True,,,0.167,0.176
+13:04:43,stress:carton,,carton,1.000,D,D,True,,,0.167,0.178
+13:04:43,stress:carton,,carton,1.000,D,A,False,,,0.165,0.209
+13:04:43,stress:carton,,carton,1.000,D,D,True,,,0.167,0.165
+13:04:43,stress:carton,,carton,1.000,D,D,True,,,0.167,0.191
+13:04:44,stress:carton,,carton,1.000,D,D,True,,,0.167,0.161
+13:04:44,stress:carton,,carton,1.000,D,D,True,,,0.167,0.163
+13:04:44,stress:carton,,carton,1.000,D,D,True,,,0.167,0.169
+13:04:45,stress:carton,,carton,1.000,D,D,True,,,0.167,0.171
+13:04:45,stress:carton,,carton,1.000,D,D,True,,,0.167,0.174
+13:04:45,stress:paper,,paper,1.000,A,A,True,,,0.004,0.180
+13:04:45,stress:paper,,paper,1.000,A,A,True,,,0.002,0.182
+13:04:45,stress:paper,,paper,1.000,A,C,False,,missed the tray while dropping,0.010,0.017
+13:04:46,stress:paper,,paper,1.000,A,A,True,,,0.003,0.185
+13:04:46,stress:paper,,paper,1.000,A,A,True,,,0.003,0.184
+13:04:46,stress:paper,,paper,1.000,A,A,True,,,0.003,0.187
+13:04:46,stress:paper,,paper,1.000,A,A,True,,,0.005,0.188
+13:04:46,stress:paper,,paper,1.000,A,C,False,,missed the tray while dropping,0.003,0.012
+13:04:47,stress:paper,,paper,1.000,A,A,True,,,0.002,0.166
+13:04:47,stress:paper,,paper,1.000,A,A,True,,,0.004,0.179
+13:04:47,stress:paper,,paper,1.000,B,B,True,,,0.166,0.177
+13:04:47,stress:paper,,paper,1.000,B,B,True,,,0.166,0.182
+13:04:48,stress:paper,,paper,1.000,B,B,True,,,0.166,0.166
+13:04:48,stress:paper,,paper,1.000,B,C,False,,,0.166,0.209
+13:04:48,stress:paper,,paper,1.000,B,B,True,,,0.166,0.179
+13:04:48,stress:paper,,paper,1.000,B,B,True,,,0.166,0.187
+13:04:49,stress:paper,,paper,1.000,B,B,True,,,0.166,0.177
+13:04:49,stress:paper,,paper,1.000,B,B,True,,,0.166,0.186
+13:04:49,stress:paper,,paper,1.000,B,C,False,,,0.166,0.209
+13:04:50,stress:paper,,paper,1.000,B,B,True,,,0.166,0.178
+13:04:50,stress:paper,,paper,1.000,C,C,True,,,0.003,0.183
+13:04:50,stress:paper,,paper,1.000,C,C,True,,,0.002,0.185
+13:04:50,stress:paper,,paper,1.000,C,C,True,,,0.003,0.187
+13:04:50,stress:paper,,paper,1.000,C,C,True,,,0.003,0.171
+13:04:51,stress:paper,,paper,1.000,C,C,True,,,0.002,0.181
+13:04:51,stress:paper,,paper,1.000,C,C,True,,,0.002,0.187
+13:04:51,stress:paper,,paper,1.000,C,C,True,,,0.005,0.183
+13:04:51,stress:paper,,paper,1.000,C,C,True,,,0.007,0.180
+13:04:51,stress:paper,,paper,1.000,C,C,True,,,0.002,0.180
+13:04:52,stress:paper,,paper,1.000,C,C,True,,,0.003,0.178
+13:04:52,stress:paper,,paper,1.000,D,D,True,,,0.166,0.181
+13:04:52,stress:paper,,paper,1.000,D,B,False,,,0.166,0.163
+13:04:52,stress:paper,,paper,1.000,D,C,False,,,0.180,0.581
+13:04:53,stress:paper,,paper,1.000,D,D,True,,,0.166,0.181
+13:04:53,stress:paper,,paper,1.000,D,elsewhere,False,,fell outside the drawers,0.166,0.162
+13:04:53,stress:paper,,paper,1.000,D,D,True,,,0.166,0.183
+13:04:54,stress:paper,,paper,1.000,D,D,True,,,0.166,0.181
+13:04:54,stress:paper,,paper,1.000,D,D,True,,,0.166,0.183
+13:04:54,stress:paper,,paper,1.000,D,D,True,,,0.166,0.188
+13:04:55,stress:paper,,paper,1.000,D,D,True,,,0.166,0.186
+13:04:55,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:55,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:55,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.163
+13:04:55,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:56,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.163
+13:04:56,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:56,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:56,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:57,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:57,stress:wrapper,,wrapper,1.000,A,A,True,,,0.000,0.162
+13:04:57,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.163
+13:04:57,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:04:58,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:04:58,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.164
+13:04:58,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:04:59,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:04:59,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.163
+13:04:59,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:04:59,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:05:00,stress:wrapper,,wrapper,1.000,B,B,True,,,0.165,0.162
+13:05:00,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.162
+13:05:00,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.162
+13:05:01,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.162
+13:05:01,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.162
+13:05:01,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.163
+13:05:01,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.162
+13:05:02,stress:wrapper,,wrapper,1.000,C,C,True,,,0.001,0.162
+13:05:02,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.163
+13:05:02,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.162
+13:05:02,stress:wrapper,,wrapper,1.000,C,C,True,,,0.000,0.163
+13:05:03,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:03,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.163
+13:05:03,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:04,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:04,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:04,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:04,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.163
+13:05:05,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:05,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.162
+13:05:05,stress:wrapper,,wrapper,1.000,D,D,True,,,0.165,0.163
+13:05:06,stress:jar,,jar,1.000,A,A,True,,,0.009,0.257
+13:05:06,stress:jar,,jar,1.000,A,A,True,,,0.031,0.264
+13:05:06,stress:jar,,jar,1.000,A,A,True,,,0.016,0.220
+13:05:06,stress:jar,,jar,1.000,A,A,True,,,0.038,0.347
+13:05:07,stress:jar,,jar,1.000,A,A,True,,,0.028,0.202
+13:05:07,stress:jar,,jar,1.000,A,A,True,,,0.019,0.188
+13:05:07,stress:jar,,jar,1.000,A,A,True,,,0.024,0.332
+13:05:07,stress:jar,,jar,1.000,A,A,True,,missed the tray while dropping,0.023,0.258
+13:05:08,stress:jar,,jar,1.000,A,A,True,,missed the tray while dropping,0.022,0.256
+13:05:08,stress:jar,,jar,1.000,A,A,True,,,0.031,0.278
+13:05:08,stress:jar,,jar,1.000,B,B,True,,,0.176,0.224
+13:05:09,stress:jar,,jar,1.000,B,C,False,,missed the tray while dropping,0.030,0.239
+13:05:09,stress:jar,,jar,1.000,B,C,False,,missed the tray while dropping,0.034,0.246
+13:05:09,stress:jar,,jar,1.000,B,B,True,,,0.179,0.295
+13:05:09,stress:jar,,jar,1.000,B,B,True,,,0.176,0.247
+13:05:10,stress:jar,,jar,1.000,B,B,True,,,0.176,0.260
+13:05:10,stress:jar,,jar,1.000,B,B,True,,,0.174,0.306
+13:05:10,stress:jar,,jar,1.000,B,B,True,,,0.176,0.241
+13:05:11,stress:jar,,jar,1.000,B,B,True,,,0.175,0.326
+13:05:11,stress:jar,,jar,1.000,B,A,False,,missed the tray while dropping,0.020,0.257
+13:05:11,stress:jar,,jar,1.000,C,C,True,,,0.040,0.226
+13:05:11,stress:jar,,jar,1.000,C,C,True,,,0.006,0.228
+13:05:11,stress:jar,,jar,1.000,C,A,False,,missed the tray while dropping,0.038,0.223
+13:05:12,stress:jar,,jar,1.000,C,C,True,,,0.039,0.250
+13:05:12,stress:jar,,jar,1.000,C,C,True,,,0.013,0.233
+13:05:12,stress:jar,,jar,1.000,C,C,True,,,0.005,0.275
+13:05:12,stress:jar,,jar,1.000,C,C,True,,missed the tray while dropping,0.035,0.245
+13:05:13,stress:jar,,jar,1.000,C,C,True,,missed the tray while dropping,0.026,0.253
+13:05:13,stress:jar,,jar,1.000,C,C,True,,,0.018,0.272
+13:05:13,stress:jar,,jar,1.000,C,C,True,,,0.024,0.200
+13:05:13,stress:jar,,jar,1.000,D,A,False,,missed the tray while dropping,0.028,0.249
+13:05:14,stress:jar,,jar,1.000,D,D,True,,,0.177,0.353
+13:05:14,stress:jar,,jar,1.000,D,D,True,,,0.176,0.328
+13:05:14,stress:jar,,jar,1.000,D,D,True,,,0.175,0.218
+13:05:15,stress:jar,,jar,1.000,D,D,True,,,0.177,0.275
+13:05:15,stress:jar,,jar,1.000,D,D,True,,,0.175,0.256
+13:05:15,stress:jar,,jar,1.000,D,D,True,,,0.174,0.205
+13:05:15,stress:jar,,jar,1.000,D,D,True,,,0.176,0.225
+13:05:16,stress:jar,,jar,1.000,D,D,True,,,0.173,0.230
+13:05:16,stress:jar,,jar,1.000,D,D,True,,,0.180,0.338

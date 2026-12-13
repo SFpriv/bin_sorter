@@ -19,7 +19,7 @@ from the centre lines), hinged on its bottom outer edge, swinging **down** 85° 
 motor on the deck by the wall. Only the target door opens. `config.json` → `mechanism.deck_doors` (or
 `--design old|deck`) switches between v3 and the old v2 tray-only design.
 
-**Classes (team decision, 28 Nov 2026):** A Paper, B Plastic and metal, C Food waste, D General waste, plus Nothing.
+**Classes (team decision, 28 Nov 2026):** A Paper, B Plastic, metal and glass (renamed from "Plastic and metal" on 4 Dec 2026; glass was always in this bin), C Food waste, D General waste, plus Nothing.
 The food-waste angle came from the team's research into Singapore's waste categories. (They first found NEA's
 *general waste collector licence* classes A–D; those cover what trucks may carry, e.g. sludge and sewage, so they
 don't suit a camera bin. Only Class B, food waste, carried over.)
@@ -51,7 +51,8 @@ Students aged about 13–17, learning as they go. When you change code:
 | `cad/` | `bin_cad.py` (CadQuery script that builds the bin; edit sizes here), `export_sim_meshes.py`, STEP + STL files |
 | `model/` | The team's Teachable Machine export (`*.tflite` + `labels.txt`) — not in the repo by default |
 | `test_photos/<class>/` | Test photos the AI was NOT trained on |
-| `runs/` | Output CSVs and videos (generated) |
+| `runs/` | Output CSVs and videos (generated) when `config.json` → `runs_folder` (the master folder's `5 Results and logs/simulation-runs`) doesn't exist |
+| `results/` | Saved results: `model-tests/README.md` is the test table for every model |
 
 ## How to run (Mac, Python 3.12/3.13, inside `.venv`)
 

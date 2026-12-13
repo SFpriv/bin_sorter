@@ -3,13 +3,25 @@
   "bin_scale": 2.5,
   "model": "model/model_unquant.tflite",
   "labels": "model/labels.txt",
+  "ai": "teachable_machine",
+  "sentisight": {
+    "_read_me": "Used when ai is \"sentisight\". Project ID and model name are on the SentiSight website. The API token is NOT stored here: set the SENTISIGHT_TOKEN environment variable.",
+    "project_id": "",
+    "model_name": "sl-classification-model-1",
+    "label_names": {
+      "_note": "SentiSight label -> config.json class, when the names differ",
+      "Plastic_and_metal": "Plastic, metal and glass"
+    }
+  },
   "confidence_threshold": 0.7,
+  "runs_folder": "../../5 Results and logs/simulation-runs",
+  "_runs_folder_note": "Where result CSVs and videos are saved, relative to this folder. If that folder does not exist, they go into runs/ instead.",
   "classes": {
     "Paper": {
       "section": "A",
       "item": "paper"
     },
-    "Plastic and metal": {
+    "Plastic, metal and glass": {
       "section": "B",
       "item": "bottle"
     },

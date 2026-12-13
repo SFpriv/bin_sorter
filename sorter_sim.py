@@ -1,7 +1,8 @@
 """Bin sorter simulation: sense -> decide -> act.
 
   sense  : webcam photo (or photos from a folder)
-  decide : your Teachable Machine model (TensorFlow Lite export) + confidence check
+  decide : your Teachable Machine model (TensorFlow Lite export) or your SentiSight.ai model
+           (online) + confidence check
   act    : MuJoCo physics model of the v2 bin turns the tray, tips it, and the item
            slides into a drawer. The program then checks which drawer it really landed in.
 
@@ -107,6 +108,63 @@ class Classifier:
             y = e / e.sum()
         order = np.argsort(-y)
         return [(self.labels[i] if i < len(self.labels) else f"class {i}", float(y[i])) for i in order]
+
+
+class SentiSightClassifier:
+    """Asks our SentiSight.ai model (online) what is in a photo. Same predict() as Classifier.
+
+    Needs internet. Each photo is sent to SentiSight, which may use credit - check your wallet.
+    The API token is read from the SENTISIGHT_TOKEN environment variable, never from a file,
+    so it can't end up on GitHub (YAI rule: no API keys in code).
+    """
+    URL = "https://platform.sentisight.ai/api/predict/{project}/{model}/"
+
+    def __init__(self, cfg):
+        s = cfg.get("sentisight", {})
+        self.token = os.environ.get("SENTISIGHT_TOKEN", "").strip()
+        if not self.token:
+            raise RuntimeError("Set your SentiSight API token first:  export SENTISIGHT_TOKEN=...")
+        if not s.get("project_id") or not s.get("model_name"):
+            raise RuntimeError("Fill in sentisight.project_id and sentisight.model_name in config.json")
+        self.url = self.URL.format(project=s["project_id"], model=s["model_name"])
+        # SentiSight doesn't send us a list of labels, so use the bin names from config.json
+        self.labels = [name for name, e in cfg["classes"].items() if e.get("section")]
+        # SentiSight labels can't have spaces, so "Food_waste" or "FoodWaste" must still find "Food waste"
+        self.names = {self.simple(name): name for name in cfg["classes"]}
+        # Labels named differently on SentiSight, e.g. "Plastic_and_metal" -> "Plastic, metal and glass"
+        for sentisight_label, name in s.get("label_names", {}).items():
+            self.names[self.simple(sentisight_label)] = name
+
+    @staticmethod
+    def simple(label):
+        """'Food_waste', 'food-waste', 'FoodWaste' and 'Food waste' all become 'foodwaste'."""
+        return "".join(ch for ch in label.lower() if ch.isalnum())
+
+    def predict(self, bgr):
+        import urllib.request
+        import urllib.error
+        ok, jpg = cv2.imencode(".jpg", bgr)                     # send the photo as a JPEG file
+        req = urllib.request.Request(self.url, data=jpg.tobytes(), method="POST", headers={
+            "X-Auth-token": self.token, "Content-Type": "application/octet-stream"})
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                answer = json.loads(r.read().decode("utf-8"))
+        except urllib.error.HTTPError as e:
+            raise RuntimeError(f"SentiSight said {e.code}: {e.read().decode('utf-8', 'replace')[:200]}")
+        # Expected answer: a list like [{"label": "Paper", "score": 97.3}, ...], score in percent
+        if not isinstance(answer, list) or not all("label" in a and "score" in a for a in answer):
+            raise RuntimeError(f"Unexpected answer from SentiSight: {str(answer)[:200]}")
+        ranked = [(self.names.get(self.simple(a["label"]), a["label"]), float(a["score"])) for a in answer]
+        if any(score > 1 for _, score in ranked):              # percent -> 0..1, like Teachable Machine
+            ranked = [(label, score / 100) for label, score in ranked]
+        return sorted(ranked, key=lambda x: -x[1])
+
+
+def make_classifier(cfg):
+    """Picks the AI from config.json "ai": "teachable_machine" (offline) or "sentisight" (online)."""
+    if cfg.get("ai", "teachable_machine") == "sentisight":
+        return SentiSightClassifier(cfg)
+    return Classifier(cfg["model"], cfg["labels"])
 
 
 def decide(cfg, ranked):
@@ -460,6 +518,16 @@ def stamp():
     return dt.datetime.now().strftime("%Y%m%d_%H%M%S")
 
 
+def runs_dir(cfg):
+    """Where result CSVs and videos go: config.json "runs_folder" if that folder exists, else runs/ here.
+
+    On our Mac it is "5 Results and logs/simulation-runs" in the master folder. On a computer
+    without that folder (e.g. a fresh copy from GitHub), results still go into runs/.
+    """
+    folder = os.path.normpath(os.path.join(HERE, cfg.get("runs_folder", "runs")))
+    return folder if os.path.isdir(folder) else os.path.join(HERE, "runs")
+
+
 def list_images(folder):
     out = []
     for root, _, files in os.walk(folder):
@@ -586,7 +654,7 @@ def interactive(args, cfg):
     msg = ""
     if not args.manual:
         try:
-            clf = Classifier(cfg["model"], cfg["labels"])
+            clf = make_classifier(cfg)
             missing = [lab for lab in clf.labels if lab not in cfg["classes"]]
             if missing:
                 msg = f"Add to config.json classes: {', '.join(missing)}"
@@ -610,7 +678,7 @@ def interactive(args, cfg):
         mode = "manual (no AI)"
     if clf is None:
         mode = "manual (no AI)"
-    log = ResultLog(os.path.join(HERE, "runs", f"results_{stamp()}.csv"))
+    log = ResultLog(os.path.join(runs_dir(cfg), f"results_{stamp()}.csv"))
     win = "Bin sorter simulation"
     cv2.namedWindow(win, cv2.WINDOW_AUTOSIZE)
     photo, dec, ranked, cycle, writer = None, None, None, None, None
@@ -665,9 +733,9 @@ def interactive(args, cfg):
                     sim.m.geom_rgba[g][3] = 0.0 if a > 0.05 else cfg["view"]["wall_opacity"]
         elif key == ord("r"):
             if writer is None:
-                path = os.path.join(HERE, "runs", f"video_{stamp()}.mp4")
+                path = os.path.join(runs_dir(cfg), f"video_{stamp()}.mp4")
                 writer = video_writer(path, fps, (out.shape[1], out.shape[0]))
-                msg = f"Recording to runs/{os.path.basename(path)}"
+                msg = f"Recording to {path}"
             else:
                 writer.release()
                 writer = None
@@ -683,7 +751,7 @@ def interactive(args, cfg):
                 msg = "No AI model loaded: use keys 1-4"
             elif images:
                 if img_i >= len(images):
-                    msg = "All photos done - results saved in runs/"
+                    msg = f"All photos done - results saved in {os.path.dirname(log.path)}"
                     if args.auto:
                         break
                     continue
@@ -710,13 +778,13 @@ def interactive(args, cfg):
 
 
 def test_folder(args, cfg):
-    clf = Classifier(cfg["model"], cfg["labels"])
+    clf = make_classifier(cfg)
     images = list_images(args.test)
     if not images or all(t is None for _, t in images):
         sys.exit("Put test photos in sub-folders named after each class, e.g. test/Paper/*.jpg")
     sim = BinSim(cfg)
     rng = random.Random(args.seed)
-    log = ResultLog(os.path.join(HERE, "runs", f"test_{stamp()}.csv"))
+    log = ResultLog(os.path.join(runs_dir(cfg), f"test_{stamp()}.csv"))
     print(f"Testing {len(images)} photos ...")
     for i, (path, true_label) in enumerate(images, 1):
         ranked = clf.predict(cv2.imread(path))
@@ -766,7 +834,7 @@ def stress(args, cfg):
         cfg["physics"]["tray_friction"] = args.friction
     sim = BinSim(cfg)
     rng = random.Random(args.seed)
-    log = ResultLog(os.path.join(HERE, "runs", f"stress_{stamp()}.csv"))
+    log = ResultLog(os.path.join(runs_dir(cfg), f"stress_{stamp()}.csv"))
     lim = cfg["servo"]
     print(f"Stress test: {args.stress} drops per item per section "
           f"(mass x{args.mass_scale}, friction {'config' if args.friction is None else args.friction})\n")
@@ -858,9 +926,12 @@ def main():
     ap.add_argument("--record-demo", metavar="VIDEO.mp4", help="no window: record a demo video, one item per drawer")
     ap.add_argument("--demo-order", default="ACBD")
     ap.add_argument("--design", choices=["deck", "old"], help="deck = v3 (deck + doors), old = v2 (tray only); default from config.json")
+    ap.add_argument("--ai", choices=["teachable_machine", "sentisight"], help="which AI decides; default from config.json")
     ap.add_argument("--seed", type=int, default=1)
     args = ap.parse_args()
     cfg = load_config(args.config)
+    if args.ai:
+        cfg["ai"] = args.ai
     if args.design:
         cfg.setdefault("mechanism", {})["deck_doors"] = args.design == "deck"
     if args.test:

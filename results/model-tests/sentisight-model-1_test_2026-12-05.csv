@@ -1,0 +1,76 @@
+time,source,true_label,predicted,confidence,decision_section,landed,mechanism_ok,overall_ok,note,peak_pan_torque_nm,peak_tilt_torque_nm
+11:08:42,General waste/trashnet_trash101.jpg,General waste,General waste,0.999,D,D,True,True,,2.291,1.758
+11:08:43,General waste/trashnet_trash102.jpg,General waste,General waste,0.906,D,D,True,True,,2.292,1.758
+11:08:44,General waste/trashnet_trash104.jpg,General waste,Paper,0.890,A,A,True,False,,0.056,1.758
+11:08:45,General waste/trashnet_trash106.jpg,General waste,General waste,0.999,D,D,True,True,,2.292,1.758
+11:08:45,General waste/trashnet_trash115.jpg,General waste,Paper,0.695,none,-,,False,Not sure (70% < 70%) - ask a person,0.011,0.168
+11:08:46,General waste/trashnet_trash116.jpg,General waste,General waste,0.553,none,-,,False,Not sure (55% < 70%) - ask a person,0.000,0.008
+11:08:47,General waste/trashnet_trash119.jpg,General waste,General waste,0.918,D,D,True,True,,2.291,1.758
+11:08:48,General waste/trashnet_trash123.jpg,General waste,Paper,0.873,A,A,True,False,,0.022,1.758
+11:08:48,General waste/trashnet_trash13.jpg,General waste,General waste,0.987,D,D,True,True,,2.291,1.758
+11:08:49,General waste/trashnet_trash130.jpg,General waste,General waste,0.566,none,-,,False,Not sure (57% < 70%) - ask a person,0.000,0.059
+11:08:50,General waste/trashnet_trash132.jpg,General waste,General waste,0.970,D,D,True,True,,2.291,1.758
+11:08:51,General waste/trashnet_trash137.jpg,General waste,General waste,0.844,D,D,True,True,,2.291,1.758
+11:08:52,General waste/trashnet_trash18.jpg,General waste,"Plastic, metal and glass",0.755,B,B,True,False,,2.304,1.758
+11:08:53,General waste/trashnet_trash19.jpg,General waste,General waste,0.992,D,D,True,True,,2.291,1.758
+11:08:53,General waste/trashnet_trash32.jpg,General waste,"Plastic, metal and glass",0.528,none,-,,False,Not sure (53% < 70%) - ask a person,0.014,0.483
+11:08:54,General waste/trashnet_trash35.jpg,General waste,"Plastic, metal and glass",0.957,B,B,True,False,,2.303,1.758
+11:08:55,General waste/trashnet_trash47.jpg,General waste,Paper,0.736,A,A,True,False,,0.034,1.758
+11:08:56,General waste/trashnet_trash56.jpg,General waste,General waste,0.845,D,D,True,True,,2.291,1.758
+11:08:57,General waste/trashnet_trash6.jpg,General waste,General waste,0.972,D,D,True,True,,2.292,1.758
+11:08:58,General waste/trashnet_trash69.jpg,General waste,"Plastic, metal and glass",0.928,B,B,True,False,,2.304,1.758
+11:08:59,General waste/trashnet_trash73.jpg,General waste,Paper,0.825,A,A,True,False,,0.012,1.758
+11:09:00,General waste/trashnet_trash74.jpg,General waste,General waste,0.990,D,D,True,True,,2.291,1.758
+11:09:01,General waste/trashnet_trash9.jpg,General waste,General waste,0.976,D,D,True,True,,2.292,1.758
+11:09:01,General waste/trashnet_trash92.jpg,General waste,General waste,0.857,D,D,True,True,,2.292,1.758
+11:09:02,General waste/trashnet_trash97.jpg,General waste,General waste,0.802,D,D,True,True,,2.292,1.758
+11:09:03,Paper/trashnet_cardboard139.jpg,Paper,Paper,1.000,A,A,True,True,,0.024,1.758
+11:09:03,Paper/trashnet_cardboard177.jpg,Paper,Paper,0.992,A,A,True,True,,0.036,1.758
+11:09:04,Paper/trashnet_cardboard202.jpg,Paper,General waste,0.829,D,D,True,False,,2.291,1.758
+11:09:05,Paper/trashnet_cardboard220.jpg,Paper,Paper,0.873,A,A,True,True,,0.014,1.758
+11:09:06,Paper/trashnet_cardboard242.jpg,Paper,Paper,0.817,A,A,True,True,,0.026,1.758
+11:09:06,Paper/trashnet_cardboard249.jpg,Paper,Paper,1.000,A,A,True,True,,0.019,1.758
+11:09:07,Paper/trashnet_cardboard299.jpg,Paper,Paper,0.968,A,A,True,True,,0.018,1.758
+11:09:08,Paper/trashnet_cardboard327.jpg,Paper,Paper,0.999,A,A,True,True,,0.029,1.758
+11:09:08,Paper/trashnet_cardboard403.jpg,Paper,Paper,1.000,A,A,True,True,,0.014,1.758
+11:09:09,Paper/trashnet_cardboard83.jpg,Paper,Paper,0.999,A,A,True,True,,0.027,1.758
+11:09:10,Paper/trashnet_cardboard95.jpg,Paper,Paper,1.000,A,A,True,True,,0.039,1.758
+11:09:10,Paper/trashnet_cardboard99.jpg,Paper,Paper,0.986,A,A,True,True,,0.020,1.758
+11:09:11,Paper/trashnet_paper100.jpg,Paper,Paper,1.000,A,A,True,True,,0.019,1.758
+11:09:11,Paper/trashnet_paper194.jpg,Paper,Paper,1.000,A,A,True,True,,0.026,1.758
+11:09:12,Paper/trashnet_paper208.jpg,Paper,Paper,0.995,A,A,True,True,,0.025,1.758
+11:09:12,Paper/trashnet_paper304.jpg,Paper,Food waste,0.979,C,C,True,False,,0.185,1.758
+11:09:13,Paper/trashnet_paper32.jpg,Paper,Paper,0.985,A,A,True,True,,0.025,1.758
+11:09:14,Paper/trashnet_paper394.jpg,Paper,Paper,0.941,A,A,True,True,,0.026,1.758
+11:09:14,Paper/trashnet_paper487.jpg,Paper,General waste,0.462,none,-,,False,Not sure (46% < 70%) - ask a person,0.000,0.005
+11:09:15,Paper/trashnet_paper505.jpg,Paper,Paper,0.600,none,-,,False,Not sure (60% < 70%) - ask a person,0.010,0.232
+11:09:16,Paper/trashnet_paper551.jpg,Paper,Paper,0.992,A,A,True,True,,0.015,1.758
+11:09:16,Paper/trashnet_paper562.jpg,Paper,Paper,0.999,A,A,True,True,,0.056,1.758
+11:09:17,Paper/trashnet_paper571.jpg,Paper,General waste,0.895,D,D,True,False,,2.292,1.758
+11:09:18,Paper/trashnet_paper69.jpg,Paper,Paper,0.999,A,A,True,True,,0.030,1.758
+11:09:18,Paper/trashnet_paper77.jpg,Paper,Paper,0.870,A,A,True,True,,0.035,1.758
+11:09:19,"Plastic, metal and glass/trashnet_glass170.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.303,1.758
+11:09:20,"Plastic, metal and glass/trashnet_glass190.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.305,1.758
+11:09:21,"Plastic, metal and glass/trashnet_glass191.jpg","Plastic, metal and glass","Plastic, metal and glass",0.967,B,B,True,True,,2.304,1.758
+11:09:22,"Plastic, metal and glass/trashnet_glass20.jpg","Plastic, metal and glass","Plastic, metal and glass",0.999,B,B,True,True,,2.304,1.758
+11:09:24,"Plastic, metal and glass/trashnet_glass326.jpg","Plastic, metal and glass","Plastic, metal and glass",0.998,B,B,True,True,,2.306,1.758
+11:09:24,"Plastic, metal and glass/trashnet_glass373.jpg","Plastic, metal and glass",General waste,0.586,none,-,,False,Not sure (59% < 70%) - ask a person,0.000,0.029
+11:09:25,"Plastic, metal and glass/trashnet_glass446.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.306,1.758
+11:09:26,"Plastic, metal and glass/trashnet_glass47.jpg","Plastic, metal and glass","Plastic, metal and glass",0.987,B,B,True,True,,2.305,1.758
+11:09:28,"Plastic, metal and glass/trashnet_metal148.jpg","Plastic, metal and glass","Plastic, metal and glass",0.985,B,B,True,True,,2.304,1.758
+11:09:29,"Plastic, metal and glass/trashnet_metal270.jpg","Plastic, metal and glass","Plastic, metal and glass",0.999,B,B,True,True,,2.307,1.758
+11:09:30,"Plastic, metal and glass/trashnet_metal272.jpg","Plastic, metal and glass","Plastic, metal and glass",0.960,B,B,True,True,,2.305,1.758
+11:09:31,"Plastic, metal and glass/trashnet_metal298.jpg","Plastic, metal and glass",General waste,0.612,none,-,,False,Not sure (61% < 70%) - ask a person,0.000,0.039
+11:09:31,"Plastic, metal and glass/trashnet_metal311.jpg","Plastic, metal and glass","Plastic, metal and glass",0.989,B,B,True,True,,2.305,1.758
+11:09:33,"Plastic, metal and glass/trashnet_metal38.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.304,1.758
+11:09:34,"Plastic, metal and glass/trashnet_metal381.jpg","Plastic, metal and glass","Plastic, metal and glass",0.873,B,B,True,True,,2.305,1.758
+11:09:35,"Plastic, metal and glass/trashnet_metal41.jpg","Plastic, metal and glass","Plastic, metal and glass",0.949,B,B,True,True,,2.306,1.757
+11:09:36,"Plastic, metal and glass/trashnet_plastic209.jpg","Plastic, metal and glass","Plastic, metal and glass",0.998,B,B,True,True,,2.304,1.758
+11:09:37,"Plastic, metal and glass/trashnet_plastic210.jpg","Plastic, metal and glass","Plastic, metal and glass",0.806,B,B,True,True,,2.309,1.758
+11:09:39,"Plastic, metal and glass/trashnet_plastic247.jpg","Plastic, metal and glass","Plastic, metal and glass",0.999,B,B,True,True,,2.304,1.758
+11:09:40,"Plastic, metal and glass/trashnet_plastic283.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.306,1.758
+11:09:41,"Plastic, metal and glass/trashnet_plastic314.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.305,1.758
+11:09:42,"Plastic, metal and glass/trashnet_plastic336.jpg","Plastic, metal and glass","Plastic, metal and glass",0.993,B,B,True,True,,2.305,1.758
+11:09:44,"Plastic, metal and glass/trashnet_plastic417.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.308,1.828
+11:09:45,"Plastic, metal and glass/trashnet_plastic43.jpg","Plastic, metal and glass","Plastic, metal and glass",0.998,B,B,True,True,,2.305,1.758
+11:09:46,"Plastic, metal and glass/trashnet_plastic79.jpg","Plastic, metal and glass","Plastic, metal and glass",1.000,B,B,True,True,,2.305,1.761

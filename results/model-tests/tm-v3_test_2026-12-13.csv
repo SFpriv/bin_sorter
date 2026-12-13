@@ -1,0 +1,76 @@
+photo,true_label,raw_label,predicted,confidence,second,second_conf,"p_Plastic, metal and glass",p_Paper,p_General waste,p_Food waste
+General waste/trashnet_trash101.jpg,General waste,General Waste,General waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+General waste/trashnet_trash102.jpg,General waste,"Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+General waste/trashnet_trash104.jpg,General waste,Paper,Paper,0.999,General waste,0.001,0.000,0.999,0.001,0.000
+General waste/trashnet_trash106.jpg,General waste,General Waste,General waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+General waste/trashnet_trash115.jpg,General waste,General Waste,General waste,0.970,Paper,0.030,0.000,0.030,0.970,0.000
+General waste/trashnet_trash116.jpg,General waste,General Waste,General waste,0.826,"Plastic, metal and glass",0.174,0.174,0.000,0.826,0.000
+General waste/trashnet_trash119.jpg,General waste,Paper,Paper,0.966,General waste,0.033,0.000,0.966,0.033,0.000
+General waste/trashnet_trash123.jpg,General waste,Paper,Paper,0.999,General waste,0.001,0.000,0.999,0.001,0.000
+General waste/trashnet_trash13.jpg,General waste,Paper,Paper,0.996,General waste,0.004,0.000,0.996,0.004,0.000
+General waste/trashnet_trash130.jpg,General waste,General Waste,General waste,0.972,Paper,0.027,0.000,0.027,0.972,0.000
+General waste/trashnet_trash132.jpg,General waste,General Waste,General waste,0.988,Paper,0.012,0.000,0.012,0.988,0.000
+General waste/trashnet_trash137.jpg,General waste,Paper,Paper,0.871,General waste,0.129,0.000,0.871,0.129,0.000
+General waste/trashnet_trash18.jpg,General waste,General Waste,General waste,1.000,"Plastic, metal and glass",0.000,0.000,0.000,1.000,0.000
+General waste/trashnet_trash19.jpg,General waste,General Waste,General waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+General waste/trashnet_trash32.jpg,General waste,Paper,Paper,0.993,General waste,0.007,0.000,0.993,0.007,0.000
+General waste/trashnet_trash35.jpg,General waste,"Plastic, Metal, Glass","Plastic, metal and glass",1.000,Food waste,0.000,1.000,0.000,0.000,0.000
+General waste/trashnet_trash47.jpg,General waste,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+General waste/trashnet_trash56.jpg,General waste,General Waste,General waste,0.989,Paper,0.011,0.000,0.011,0.989,0.000
+General waste/trashnet_trash6.jpg,General waste,General Waste,General waste,0.998,"Plastic, metal and glass",0.002,0.002,0.000,0.998,0.000
+General waste/trashnet_trash69.jpg,General waste,"Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+General waste/trashnet_trash73.jpg,General waste,Paper,Paper,0.819,General waste,0.181,0.000,0.819,0.181,0.000
+General waste/trashnet_trash74.jpg,General waste,Paper,Paper,0.861,General waste,0.139,0.000,0.861,0.139,0.000
+General waste/trashnet_trash9.jpg,General waste,General Waste,General waste,1.000,Paper,0.000,0.000,0.000,1.000,0.000
+General waste/trashnet_trash92.jpg,General waste,"Plastic, Metal, Glass","Plastic, metal and glass",0.918,General waste,0.081,0.918,0.000,0.081,0.000
+General waste/trashnet_trash97.jpg,General waste,General Waste,General waste,0.977,"Plastic, metal and glass",0.023,0.023,0.000,0.977,0.000
+Paper/trashnet_cardboard139.jpg,Paper,Paper,Paper,1.000,"Plastic, metal and glass",0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard177.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard202.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard220.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard242.jpg,Paper,Paper,Paper,1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard249.jpg,Paper,Paper,Paper,1.000,"Plastic, metal and glass",0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard299.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard327.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard403.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard83.jpg,Paper,Paper,Paper,1.000,"Plastic, metal and glass",0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_cardboard95.jpg,Paper,Paper,Paper,0.924,"Plastic, metal and glass",0.076,0.076,0.924,0.000,0.000
+Paper/trashnet_cardboard99.jpg,Paper,"Plastic, Metal, Glass","Plastic, metal and glass",0.994,Food waste,0.006,0.994,0.000,0.000,0.006
+Paper/trashnet_paper100.jpg,Paper,Paper,Paper,1.000,Food waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper194.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper208.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper304.jpg,Paper,General Waste,General waste,0.826,Paper,0.152,0.022,0.152,0.826,0.000
+Paper/trashnet_paper32.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper394.jpg,Paper,General Waste,General waste,0.999,Paper,0.001,0.000,0.001,0.999,0.000
+Paper/trashnet_paper487.jpg,Paper,Paper,Paper,1.000,"Plastic, metal and glass",0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper505.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper551.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper562.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper571.jpg,Paper,General Waste,General waste,0.888,"Plastic, metal and glass",0.059,0.059,0.053,0.888,0.000
+Paper/trashnet_paper69.jpg,Paper,Paper,Paper,1.000,General waste,0.000,0.000,1.000,0.000,0.000
+Paper/trashnet_paper77.jpg,Paper,Paper,Paper,0.999,"Plastic, metal and glass",0.000,0.000,0.999,0.000,0.000
+"Plastic, metal and glass/trashnet_glass170.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass190.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass191.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass20.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,Paper,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass326.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass373.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass446.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_glass47.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.999,General waste,0.001,0.999,0.000,0.001,0.000
+"Plastic, metal and glass/trashnet_metal148.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_metal270.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_metal272.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_metal298.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.911,General waste,0.088,0.911,0.002,0.088,0.000
+"Plastic, metal and glass/trashnet_metal311.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,Food waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_metal38.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_metal381.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.666,General waste,0.334,0.666,0.000,0.334,0.000
+"Plastic, metal and glass/trashnet_metal41.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.902,Paper,0.090,0.902,0.090,0.008,0.000
+"Plastic, metal and glass/trashnet_plastic209.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,Paper,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_plastic210.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.637,General waste,0.363,0.637,0.000,0.363,0.000
+"Plastic, metal and glass/trashnet_plastic247.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,Food waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_plastic283.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_plastic314.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_plastic336.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_plastic417.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",1.000,General waste,0.000,1.000,0.000,0.000,0.000
+"Plastic, metal and glass/trashnet_plastic43.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.945,General waste,0.055,0.945,0.000,0.055,0.000
+"Plastic, metal and glass/trashnet_plastic79.jpg","Plastic, metal and glass","Plastic, Metal, Glass","Plastic, metal and glass",0.949,Paper,0.051,0.949,0.051,0.000,0.000
