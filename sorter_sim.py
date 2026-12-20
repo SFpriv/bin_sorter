@@ -160,11 +160,61 @@ class SentiSightClassifier:
         return sorted(ranked, key=lambda x: -x[1])
 
 
-def make_classifier(cfg):
-    """Picks the AI from config.json "ai": "teachable_machine" (offline) or "sentisight" (online)."""
+class FallbackClassifier:
+    """SentiSight first, Teachable Machine as the backup. Same predict() as Classifier.
+
+    If SentiSight fails during a run (no internet, out of credit, wrong token, odd answer),
+    we switch to Teachable Machine for the rest of the run, so a live demo keeps going.
+    Only the live window uses this: --test never switches, so a test table comes from one model.
+    """
+
+    def __init__(self, main, cfg):
+        self.main = main
+        self.labels = main.labels
+        self.on_backup = False        # True once we have switched to Teachable Machine
+        self.note = ""                # message for the window, set when we switch
+        try:                          # load the backup now, so a missing model shows up before the demo
+            self.backup = Classifier(cfg["model"], cfg["labels"])
+        except Exception as e:
+            print(f"\n[!] No backup: the Teachable Machine model didn't load ({e})\n")
+            self.backup = None
+
+    def predict(self, bgr):
+        if not self.on_backup:
+            try:
+                return self.main.predict(bgr)
+            except Exception as e:
+                if self.backup is None:
+                    raise                 # no backup to switch to, so stop as before
+                print(f"\n[!] SentiSight failed: {e}\n    Switching to Teachable Machine for the rest of this run.\n")
+                self.on_backup = True
+                self.labels = self.backup.labels
+                self.note = "SentiSight failed: now using Teachable Machine"
+        return self.backup.predict(bgr)
+
+
+def make_classifier(cfg, fallback=False):
+    """Picks the AI from config.json "ai": "teachable_machine" (offline) or "sentisight" (online).
+
+    fallback=True (live window only): SentiSight with Teachable Machine as the backup.
+    """
     if cfg.get("ai", "teachable_machine") == "sentisight":
-        return SentiSightClassifier(cfg)
+        if not fallback:
+            return SentiSightClassifier(cfg)
+        try:
+            return FallbackClassifier(SentiSightClassifier(cfg), cfg)
+        except RuntimeError as e:     # no token or no project_id: start on Teachable Machine
+            print(f"\n[!] SentiSight not ready: {e}\n    Using Teachable Machine instead.\n")
     return Classifier(cfg["model"], cfg["labels"])
+
+
+def show_switch(clf, msg):
+    """If the AI just switched to the backup, put that message in the window."""
+    note = getattr(clf, "note", "")
+    if note:
+        clf.note = ""
+        return note
+    return msg
 
 
 def decide(cfg, ranked):
@@ -654,7 +704,7 @@ def interactive(args, cfg):
     msg = ""
     if not args.manual:
         try:
-            clf = make_classifier(cfg)
+            clf = make_classifier(cfg, fallback=True)
             missing = [lab for lab in clf.labels if lab not in cfg["classes"]]
             if missing:
                 msg = f"Add to config.json classes: {', '.join(missing)}"
@@ -760,11 +810,13 @@ def interactive(args, cfg):
                 photo = cv2.imread(path)
                 source = os.path.relpath(path, args.images)
                 ranked = clf.predict(photo)
+                msg = show_switch(clf, msg)
                 dec = decide(cfg, ranked)
                 cycle = SortCycle(sim, dec, rng)
             elif live is not None:
                 photo, true_label, source = live.copy(), None, "webcam"
                 ranked = clf.predict(photo)
+                msg = show_switch(clf, msg)
                 dec = decide(cfg, ranked)
                 cycle = SortCycle(sim, dec, rng)
             else:

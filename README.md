@@ -67,8 +67,15 @@ in new TensorFlow versions (the "DepthwiseConv2D groups" error). The TFLite file
 ### Optional: use your SentiSight.ai model instead (online)
 
 SentiSight runs on the SentiSight website, so this needs internet, and each photo is sent there
-(it may use credit). We use it to **compare** with Teachable Machine; Teachable Machine stays the
-demo model because it runs offline.
+(it may use credit). Our plan (16 Dec): SentiSight is the main demo model and Teachable Machine is
+the backup.
+
+**Automatic backup (live window only):** if SentiSight fails during a run (no internet, out of credit,
+wrong token, an answer the code doesn't understand), the program switches to Teachable Machine for the
+rest of that run, prints why in Terminal and shows "SentiSight failed: now using Teachable Machine"
+in the window. If the token or `project_id` is missing, it starts on Teachable Machine straight away.
+`--test` never switches: a test table always comes from one model, so an error there stops the test.
+A photo can take up to 30 seconds before a lost connection counts as a failure.
 
 1. Train a **single-label classification** model on SentiSight with one label per bin. SentiSight
    labels can't contain spaces, so use `Paper`, `Plastic_metal_and_glass`, `Food_waste`, `General_waste`.
